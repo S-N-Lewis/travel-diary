@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Suning Liu — 澳新旅行日记 · Australia &amp; New Zealand Travel Diary</title>
+<meta name="description" content="Suning Liu's 18-day Australia & New Zealand travel diary, 29 Jul – 15 Aug 2026: Sydney, Melbourne, Queenstown, Milford Sound, Mt Cook, Rotorua and more. Interactive map + photo exhibition.">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <p class="eyebrow" data-i18n="eyebrow">18 天 · 澳大利亚 &amp; 新西兰 · 2026-07-29 — 2026-08-15</p>
+    <h1><span class="zh">澳新旅行日记</span> <span class="en-sub">Australia &amp; New Zealand Travel Diary</span></h1>
+    <p class="sub" data-i18n="subtitle">一张地图，十八天。点一个图钉，走进那一天。 / One map, eighteen days. Tap a pin to step into that day.</p>
+    <div class="header-actions">
+      <button id="langToggle" type="button">English</button>
+      <a class="back" href="https://suning.xyz.ci" data-i18n="back">← 回到个人网站</a>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section aria-label="Map">
+    <div id="map"></div>
+    <p class="map-hint" data-i18n="mapHint">点击地图上的数字图钉查看当天的日记和照片。 / Tap a numbered pin to open that day's diary and photos.</p>
+  </section>
+
+  <nav id="dayChips" aria-label="Days"></nav>
+
+  <section id="dayPanel" aria-live="polite">
+    <p class="placeholder" data-i18n="pickDay">👆 先点一个图钉，或下面选一天。 / Pick a pin on the map, or a day below.</p>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>© 2026 Suning Liu · <span data-i18n="footNote">照片由作者拍摄，陆续上传中。 / Photos by the author, being uploaded.</span></p>
+  </div>
+</footer>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
