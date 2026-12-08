@@ -4,16 +4,17 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Suning Liu — 澳新旅行日记 · Australia &amp; New Zealand Travel Diary</title>
-<meta name="description" content="Suning Liu's 18-day Australia & New Zealand travel diary, 29 Jul – 15 Aug 2026: Sydney, Melbourne, Queenstown, Milford Sound, Mt Cook, Rotorua and more. Interactive map + photo exhibition.">
+<meta name="description" content="Suning Liu's 18-day Australia & New Zealand travel diary, 29 Jul – 15 Aug 2026: Sydney, Melbourne, Queenstown, Milford Sound, Mt Cook, Rotorua and more. A photo travel blog.">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<header class="site-header">
+<header class="masthead">
   <div class="wrap">
     <p class="eyebrow" data-i18n="eyebrow">18 天 · 澳大利亚 &amp; 新西兰 · 2026-07-29 — 2026-08-15</p>
-    <h1><span class="zh">澳新旅行日记</span> <span class="en-sub">Australia &amp; New Zealand Travel Diary</span></h1>
-    <p class="sub" data-i18n="subtitle">一张地图，十八天。点一个图钉，走进那一天。 / One map, eighteen days. Tap a pin to step into that day.</p>
+    <h1>澳新旅行日记</h1>
+    <p class="masthead-sub">Australia &amp; New Zealand Travel Diary</p>
+    <p class="byline">Suning Liu · 4 人朋友团 · 悉尼 → 墨尔本 → 南岛 → 北岛 → 奥克兰</p>
     <div class="header-actions">
       <button id="langToggle" type="button">English</button>
       <a class="back" href="https://suning.xyz.ci" data-i18n="back">← 回到个人网站</a>
@@ -22,16 +23,20 @@
 </header>
 
 <main class="wrap">
-  <section aria-label="Map">
-    <div id="map"></div>
-    <p class="map-hint" data-i18n="mapHint">点击地图上的数字图钉查看当天的日记和照片。 / Tap a numbered pin to open that day's diary and photos.</p>
+  <section class="route" id="routeSection" aria-label="Route map">
+    <div class="route-head">
+      <h2 class="route-title" data-i18n="routeTitle">🗺️ 行程路线 · 18 天</h2>
+      <button id="mapToggle" type="button" aria-expanded="true" data-i18n="mapCollapse">收起地图 ↑</button>
+    </div>
+    <div id="mapWrap">
+      <div id="map"></div>
+      <p class="map-hint" data-i18n="mapHint">点地图上的数字，跳到那一天的日记。 / Tap a number on the map to jump to that day.</p>
+    </div>
   </section>
 
   <nav id="dayChips" aria-label="Days"></nav>
 
-  <section id="dayPanel" aria-live="polite">
-    <p class="placeholder" data-i18n="pickDay">👆 先点一个图钉，或下面选一天。 / Pick a pin on the map, or a day below.</p>
-  </section>
+  <div id="feed" aria-live="polite"></div>
 </main>
 
 <footer class="site-footer">

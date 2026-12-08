@@ -3,6 +3,14 @@
 > 状态：照片尚未上传。本页是“每一天需要哪些照片”的清单，照片由 Sully 从 Google Photos 提供后，按下面的流程检查、去 EXIF、再发布。
 > Status: photos not yet uploaded. This is the per-day shot list. Photos come from Sully's Google Photos and go live only after the checks below.
 
+## 版式说明（大图杂志风）
+
+- 网站是博客式长文：18 天按顺序排成一篇文章流，每一天是一张杂志卡片。
+- **封面（hero）**：每一天的第一张照片（`dayXX-01.jpg`）会放大成整张卡片的大封面图，16:9，配大字标题。请把当天最出片的一张放在第一位。
+- **小图集**：当天的其余照片（`dayXX-02.jpg` 起）排成小图网格。
+- 照片没到之前，封面和小图都是占位图（渐变底 + 拍点文字 + “照片待上传”），不影响版式。
+- 顶部只有一条瘦的路线地图（约 220px，可收起），点地图上的数字可跳到对应那一天。
+
 ## 安全规则（硬性，缺一不可）
 
 1. **先看后发**：每一张照片发布前必须用人眼看过内容，确认是风景/旅行照。
@@ -10,7 +18,7 @@
 3. **去 EXIF / GPS**：发布前必须清除全部 EXIF（尤其 GPS 位置、拍摄时间、设备信息）。推荐：
    `exiftool -all= photo.jpg`（保留文件本身），或 macOS 预览导出时不勾选位置信息。核查：`exiftool photo.jpg` 应看不到 GPS / 位置。
 4. **只删已上线的**：Drive 原图只有在对应照片已在网站上验证可见后，才能删除（trash，可恢复）；一次只删已验证的那几张。本任务不删任何东西。
-5. 文件放在 `photos/<day>/`，文件名 `day01-01.jpg` 这种格式，并在 `data/trip.json` 对应 day 的 `photos` 数组里登记 `{ "src": "photos/01/day01-01.jpg", "caption": "说明文字" }`。
+5. 文件放在 `photos/<day>/`，文件名 `day01-01.jpg` 这种格式，并在 `data/trip.json` 对应 day 的 `photos` 数组里登记 `{ "src": "photos/01/day01-01.jpg", "caption": "说明文字" }`。**第一张（`dayXX-01.jpg`）就是当天的杂志封面**，请放当天最出片的一张；其余的按顺序进小图集。照片文件缺失或损坏时，页面会自动回落显示占位图，不会破版。
 
 ## 每天需要的照片
 

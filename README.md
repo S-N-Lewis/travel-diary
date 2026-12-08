@@ -10,18 +10,27 @@ Live site: **https://suning.kz.ci** (GitHub Pages, custom domain via freedns.my)
 ## How it works
 
 - Plain static site — no build step. `index.html` + `styles.css` + `app.js` + `data/trip.json`.
-- Interactive map: [Leaflet](https://leafletjs.com/) + OpenStreetMap tiles, no API key.
-  One numbered marker per day; click a marker (or a day chip) to open that day's
-  diary entry, itinerary, local tips and photo gallery.
+- Magazine blog layout: all 18 days render as article cards in one scrollable
+  feed. Each day has a LARGE hero cover (the first photo in `trip.json`, or an
+  elegant placeholder until photos arrive), diary headline, itinerary timeline,
+  local tips and a small photo gallery grid. No click-to-open panel.
+- Slim route strip at the top: [Leaflet](https://leafletjs.com/) + OpenStreetMap
+  tiles, no API key, ~220px tall and collapsible. One numbered marker per day;
+  click a marker (or a day chip in the sticky nav) to jump to that day's article.
+  Scrolling the feed highlights the current day's chip and marker.
 - Bilingual chrome: 中文 / English toggle (diary content is written in Chinese
   with English place names).
 - Deployed by GitHub Actions (`.github/workflows/deploy.yml`) on every push to `main`.
 
 ## Photos — read before adding any
 
-Photos are **not** in this repo yet. The gallery shows per-day placeholders
-("照片待上传") with a shot list. See **[PHOTOS.md](PHOTOS.md)** and
-**[manifest.json](manifest.json)** for the per-day manifest.
+Photos are **not** in this repo yet. Each day shows a large hero placeholder
+("照片待上传") plus a small gallery grid of placeholders from the shot list.
+See **[PHOTOS.md](PHOTOS.md)** and **[manifest.json](manifest.json)** for the
+per-day manifest. Drop-in contract: the first photo of a day
+(`photos/01/day01-01.jpg`) becomes that day's magazine cover; the rest go in
+the gallery grid. A missing or broken photo file falls back to the placeholder
+automatically.
 
 Hard rules:
 
