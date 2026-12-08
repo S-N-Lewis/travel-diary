@@ -1,0 +1,1383 @@
+{
+ "title_en": "Suning Liu — Australia & New Zealand Travel Diary",
+ "title_zh": "刘苏宁 — 澳新旅行日记",
+ "dateRange": "2026-07-29 ~ 2026-08-15",
+ "days": [
+  {
+   "day": 1,
+   "date": "2026-07-29",
+   "dateLabel": "7/29",
+   "weekday": "周三",
+   "theme": "悉尼集合 · 歌剧院日落",
+   "place_en": "Sydney",
+   "place_zh": "悉尼",
+   "lat": -33.8688,
+   "lng": 151.2093,
+   "weather": {
+    "high": 17,
+    "icon": "partlyCloudy",
+    "low": 10
+   },
+   "activities": [
+    {
+     "name": "✈️ 国内航班陆续抵达悉尼",
+     "time": "10:00-14:00",
+     "duration": "陆续到达",
+     "transport": "机场快线/打车",
+     "note": "机场→市区：Opal卡火车$22/人(13min)，出租车$60固定价，Uber $35-55。入住推荐Circular Quay或Darling Harbour区域"
+    },
+    {
+     "name": "悉尼歌剧院+海港大桥+皇家植物园",
+     "time": "15:00-17:30",
+     "duration": "2.5h",
+     "transport": "步行",
+     "note": "麦考利夫人椅(Mrs Macquarie's Chair)拍歌剧院+海港大桥经典机位。歌剧院外观免费，入内参观1hr导览$48/人"
+    },
+    {
+     "name": "岩石区(The Rocks)漫步",
+     "time": "17:30-18:30",
+     "duration": "1h",
+     "transport": "步行",
+     "note": "悉尼发源地，砂岩历史建筑群，周末集市16:00收摊"
+    },
+    {
+     "name": "🍽️ 晚餐：Cafe Sydney",
+     "time": "19:00",
+     "duration": "1.5h",
+     "transport": "步行",
+     "note": "歌剧院+海港大桥双景观屋顶餐厅，必提前预订"
+    }
+   ],
+   "tips": [
+    "🎯 日落前1小时去Opera Bar（歌剧院台阶下方）拍歌剧院+海港大桥同框，比麦考利夫人椅人少且出片",
+    "🍴 悉尼岩蚝(Sydney Rock Oyster)是澳洲特有品种，Circular Quay/鱼市场必尝；还有Chat Thai的泰式奶茶是悉尼网红",
+    "🛍️ 澳洲必买伴手礼：Tim Tam饼干(Woolworths $4.5)、Jurlique茱莉蔻(比国内便宜30-40%)、袋鼠肉干、Macadamia坚果"
+   ],
+   "photos": [],
+   "shots": [
+    "歌剧院 + 海港大桥日落 (Mrs Macquarie's Chair / Opera Bar)",
+    "岩石区砂岩老街",
+    "Cafe Sydney 屋顶露台夜景"
+   ]
+  },
+  {
+   "day": 2,
+   "date": "2026-07-30",
+   "dateLabel": "7/30",
+   "weekday": "周四",
+   "theme": "🏔️ 蓝山一日游",
+   "place_en": "Blue Mountains · Katoomba",
+   "place_zh": "蓝山 · 卡图姆巴",
+   "lat": -33.7158,
+   "lng": 150.3119,
+   "weather": {
+    "high": 15,
+    "icon": "cloudy",
+    "low": 8
+   },
+   "activities": [
+    {
+     "name": "出发蓝山",
+     "time": "08:00-09:30",
+     "duration": "1.5h",
+     "transport": "自驾/包车",
+     "note": "建议包车或跟团，冬季蓝山可能会起雾但雾气缭绕反而出片"
+    },
+    {
+     "name": "Scenic World+三姐妹峰",
+     "time": "09:30-12:30",
+     "duration": "3h",
+     "transport": "步行",
+     "note": "Unlimited Discovery Pass $64/人：含世界最陡铁路Scenic Railway、Skyway空中缆车、Cableway、2.4km Walkway雨林步道。Echo Point看三姐妹峰"
+    },
+    {
+     "name": "🍽️ 午餐：The Yellow Deli",
+     "time": "12:30-13:30",
+     "duration": "1h",
+     "transport": "步行",
+     "note": "蓝山Katoomba小镇特色素食三明治/沙拉"
+    },
+    {
+     "name": "蓝山观景台+瀑布",
+     "time": "14:00-15:30",
+     "duration": "1.5h",
+     "transport": "步行",
+     "note": "Leura小镇+Wentworth Falls，冬天水量充沛"
+    },
+    {
+     "name": "返回悉尼市区",
+     "time": "15:30-17:00",
+     "duration": "1.5h",
+     "transport": "包车",
+     "note": ""
+    },
+    {
+     "name": "🍽️ 晚餐：Icebergs Dining Room",
+     "time": "19:00",
+     "duration": "2h",
+     "transport": "公交/打车",
+     "note": "Bondi Beach标致性餐厅，建议预订"
+    }
+   ],
+   "tips": [
+    "🎯 Scenic Railway世界最陡客运火车(52°)坐第一排拍视频，三姐妹峰Echo Point上午11点后雾气散开最出片",
+    "🍴 Leura小镇的Devonshire Tea英式奶油茶点，The Candy Store和Leura Garage都值得停",
+    "💡 蓝山冬季上午常起雾反而仙境感，Leura小镇的花园冬季也有别样风景；Scenic World提前在Klook购票可打折"
+   ],
+   "photos": [],
+   "shots": [
+    "三姐妹峰 Echo Point",
+    "Scenic Railway 第一排视角",
+    "Leura 小镇 / Wentworth Falls"
+   ]
+  },
+  {
+   "day": 3,
+   "date": "2026-07-31",
+   "dateLabel": "7/31",
+   "weekday": "周五",
+   "theme": "悉尼慢游 · 海岸步道",
+   "place_en": "Sydney",
+   "place_zh": "悉尼",
+   "lat": -33.8388,
+   "lng": 151.2393,
+   "weather": {
+    "high": 18,
+    "icon": "sunny",
+    "low": 11
+   },
+   "activities": [
+    {
+     "name": "岩石区周末集市(The Rocks Market)",
+     "time": "09:00-11:00",
+     "duration": "2h",
+     "transport": "步行",
+     "note": "周五10:00-15:00(街头美食街)，周末10:00-17:00(手工艺品+街头艺人)。免费入场"
+    },
+    {
+     "name": "维多利亚女王大厦(QVB)",
+     "time": "11:00-12:00",
+     "duration": "1h",
+     "transport": "步行",
+     "note": "百年罗马式建筑，悉尼最美购物中心，拍建筑大片+逛逛精品店"
+    },
+    {
+     "name": "🍽️ 午餐：The Grounds of the City",
+     "time": "12:00-13:00",
+     "duration": "1h",
+     "transport": "步行",
+     "note": "CBD室内花园主题餐厅，出片率极高"
+    },
+    {
+     "name": "Bondi to Coogee海岸步道",
+     "time": "13:30-15:30",
+     "duration": "2h",
+     "transport": "公交",
+     "note": "6km经典海岸步道，经Bondi→Tamarama→Bronte→Clovelly→Coogee，轻松出片。公交从CBD约30min"
+    },
+    {
+     "name": "邦迪海滩休整",
+     "time": "16:00-17:00",
+     "duration": "1h",
+     "transport": "步行",
+     "note": "邦迪先锋海滨文化，拍标志性泳池"
+    },
+    {
+     "name": "🍽️ 晚餐：Chin Chin (悉尼)",
+     "time": "19:00",
+     "duration": "1.5h",
+     "transport": "公交",
+     "note": ""
+    }
+   ],
+   "tips": [
+    "🎯 The Rocks周末集市开到下午4点，手工皮具和土著艺术品值得买；QVB的玻璃穹顶和彩色楼梯非常出片",
+    "🍴 Pancakes On The Rocks($18/人)是悉尼老字号松饼店，推荐Devil's Delight巧克力松饼",
+    "💡 7月冬季有Bondi Festival，海滩上有滑冰场和摩天轮，悉尼冬季限定体验！"
+   ],
+   "photos": [],
+   "shots": [
+    "岩石区周末集市",
+    "QVB 玻璃穹顶",
+    "Bondi to Coogee 海岸步道 / Icebergs 泳池"
+   ]
+  },
+  {
+   "day": 4,
+   "date": "2026-08-01",
+   "dateLabel": "8/1",
+   "weekday": "周六",
+   "theme": "✈️ 悉尼→墨尔本·涂鸦巷探索",
+   "place_en": "Melbourne",
+   "place_zh": "墨尔本",
+   "lat": -37.8136,
+   "lng": 144.9631,
+   "weather": {
+    "high": 16,
+    "icon": "sunny",
+    "low": 9
+   },
+   "activities": [
+    {
+     "name": "✈️ 悉尼→墨尔本国内航班",
+     "time": "09:00-10:30",
+     "duration": "1.5h",
+     "transport": "飞机",
+     "note": "Virgin/Jetstar/Qantas $80-150/人。SkyBus机场→市区$25.90单程/34min。墨尔本CBD电车免费(Tram Zone)"
+    },
+    {
+     "name": "入住+Flinders Lane午餐",
+     "time": "12:00-13:00",
+     "duration": "1h",
+     "transport": "步行",
+     "note": "推荐住Southbank或CBD区域"
+    },
+    {
+     "name": "Hosier Lane涂鸦巷+联邦广场+Flinders车站",
+     "time": "13:00-15:30",
+     "duration": "2.5h",
+     "transport": "步行",
+     "note": "Hosier Lane出片圣地，涂鸦不断变化。联邦广场看建筑，Flinders St车站是墨尔本标志"
+    },
+    {
+     "name": "南岸雅拉河散步+NGV",
+     "time": "15:30-17:00",
+     "duration": "1.5h",
+     "transport": "步行",
+     "note": "雅拉河两岸散步，NGV维多利亚国家美术馆免费常设展"
+    },
+    {
+     "name": "🍽️ 晚餐：Tipo 00",
+     "time": "19:00",
+     "duration": "1.5h",
+     "transport": "步行",
+     "note": ""
+    }
+   ],
+   "tips": [
+    "🎯 Hosier Lane涂鸦街每2-3周更新一次，建议穿纯色衣服拍照更出片；Flinders Station大钟下集合是墨尔本地标",
+    "🍴 Lune Croissanterie($10/人)被称为世界最好吃的可颂，排队30分钟起但值得；维多利亚女王市场冬季夜市(Winter Night Market)周三晚有",
+    "💡 墨尔本CBD有免费电车区(Free Tram Zone)，大部分景点都在区内，不需买Myki卡"
+   ],
+   "photos": [],
+   "shots": [
+    "Hosier Lane 涂鸦墙",
+    "Flinders St 车站大钟",
+    "雅拉河畔 / NGV 夜景"
+   ]
+  },
+  {
+   "day": 5,
+   "date": "2026-08-02",
+   "dateLabel": "8/2",
+   "weekday": "周日",
+   "theme": "🐧 菲利普岛·企鹅归巢",
+   "place_en": "Phillip Island",
+   "place_zh": "菲利普岛",
+   "lat": -38.4836,
+   "lng": 145.2335,
+   "weather": {
+    "high": 15,
+    "icon": "partlyCloudy",
+    "low": 8
+   },
+   "activities": [
+    {
+     "name": "St Kilda海滩早间散步",
+     "time": "09:00-10:00",
+     "duration": "1h",
+     "transport": "电车25min",
+     "note": "96路电车CBD直达。看标志性码头+彩虹小屋"
+    },
+    {
+     "name": "Brighton Beach彩虹小屋",
+     "time": "10:00-11:30",
+     "duration": "1h",
+     "transport": "火车30min",
+     "note": "82座彩色木制更衣小屋排成一列，巨出片。免费。建议上午光线最佳"
+    },
+    {
+     "name": "🍽️ 午餐：Chin Chin Melbourne",
+     "time": "12:00",
+     "duration": "1.5h",
+     "transport": "火车回CBD",
+     "note": ""
+    },
+    {
+     "name": "自驾/跟团前往菲利普岛",
+     "time": "14:00-17:00",
+     "duration": "1.5h车程",
+     "transport": "自驾/跟团",
+     "note": "推荐自驾更灵活，沿途经过Stanley小镇"
+    },
+    {
+     "name": "Phillip Island Nature Parks",
+     "time": "17:00-18:30",
+     "duration": "1.5h",
+     "transport": "步行",
+     "note": "考拉中心看野生考拉+Nobbies Centre看海豹岩"
+    },
+    {
+     "name": "🐧 神仙企鹅归巢(Penguin Parade)",
+     "time": "17:30-18:30",
+     "duration": "1h",
+     "transport": "步行",
+     "note": "⚠️ 必须提前订票(penguins.org.au)经常售罄！普通看台$34、Penguins Plus $93、地下看台$103。日落时分企鹅列队从海面归来，世界级奇观"
+    },
+    {
+     "name": "返回墨尔本市区",
+     "time": "19:00-21:00",
+     "duration": "1.5h",
+     "transport": "自驾",
+     "note": "冬季天黑早，驾驶注意安全。早点休息明日飞新西兰"
+    }
+   ],
+   "tips": [
+    "🎯 企鹅归巢必须提前预订！普通看台$28，地下观景台更近但更贵；傍晚海风极冷，务必穿羽绒+防风衣",
+    "🍴 Phillip Island上的Pino's Trattoria意大利菜不错，墨尔本出发建议带零食在路上吃",
+    "💡 企鹅回巢时间随日落变化，夏季约6pm冬季约8pm，全程禁止拍照(闪光灯会伤害企鹅眼睛)"
+   ],
+   "photos": [],
+   "shots": [
+    "Brighton Beach 彩虹小屋",
+    "St Kilda 码头",
+    "菲利普岛企鹅归巢 (禁拍, 仅文字记录)"
+   ]
+  },
+  {
+   "day": 6,
+   "date": "2026-08-03",
+   "dateLabel": "8/3",
+   "weekday": "周一",
+   "theme": "墨尔本最后一天 · 深夜飞奥克兰",
+   "place_en": "Melbourne",
+   "place_zh": "墨尔本",
+   "lat": -37.7836,
+   "lng": 144.9931,
+   "weather": {
+    "high": 14,
+    "icon": "partlyCloudy",
+    "low": 8
+   },
+   "activities": [
+    {
+     "name": "维多利亚女王市场(QVM)",
+     "time": "09:00-11:00",
+     "duration": "2h",
+     "transport": "步行",
+     "note": "免费入场！600+摊位，熟食大厅必逛。周一/三休市，周二四五六日开。买澳洲蜂蜜/果酱伴手礼"
+    },
+    {
+     "name": "🍽️ 午餐：QVM Market Lane熟食区",
+     "time": "11:30-13:00",
+     "duration": "1.5h",
+     "transport": "步行",
+     "note": ""
+    },
+    {
+     "name": "墨尔本自由活动·最后扫货",
+     "time": "13:00-18:00",
+     "duration": "5h",
+     "transport": "步行/电车",
+     "note": "推荐：State Library穹顶免费、Fitzroy区逛独立品牌店、或Southbank沿着Yarra河散步"
+    },
+    {
+     "name": "🍽️ 晚餐：墨尔本告别餐",
+     "time": "18:00-20:00",
+     "duration": "2h",
+     "transport": "步行",
+     "note": ""
+    },
+    {
+     "name": "🚌 SkyBus前往机场",
+     "time": "21:00-23:00",
+     "duration": "2h",
+     "transport": "SkyBus机场巴士",
+     "note": "Southern Cross Station出发→墨尔本T2(国际)，约30min。已网上买票可扫码上车"
+    },
+    {
+     "name": "✈️【已出票】JQ217 墨尔本→奥克兰",
+     "time": "23:55",
+     "duration": "3h35m",
+     "transport": "Jetstar红眼航班",
+     "note": "已购服务：休息室/优惠券/购物券。飞行约3.5h，全程可睡觉。机上准备入境卡填写"
+    }
+   ],
+   "tips": [
+    "🎯 维妈市场下午2点收摊早点去，冬季夜市周三四五晚有，热红酒+西班牙海鲜饭不容错过",
+    "🍴 维妈市场必吃：Borek($8)、西班牙海鲜饭($12)、新鲜生蚝($18/打)；可颂去Agathé Pâtisserie（南墨尔本市场）",
+    "💡 墨尔本被称为澳洲咖啡首都，Patricia Coffee Brewers被公认为第一"
+   ],
+   "photos": [],
+   "shots": [
+    "维多利亚女王市场熟食大厅",
+    "州立图书馆穹顶",
+    "墨尔本街头夜景"
+   ]
+  },
+  {
+   "day": 7,
+   "date": "2026-08-04",
+   "dateLabel": "8/4",
+   "weekday": "周二",
+   "theme": "✈️ 奥克兰转机→皇后镇",
+   "place_en": "Queenstown",
+   "place_zh": "皇后镇",
+   "lat": -45.0312,
+   "lng": 168.6626,
+   "weather": {
+    "high": 9,
+    "icon": "cloudy",
+    "low": 1
+   },
+   "activities": [
+    {
+     "name": "🛬 抵达奥克兰·入境出关",
+     "time": "05:30-06:30",
+     "duration": "1h",
+     "transport": "步行",
+     "note": "⚠️ 新西兰生物安检极严，带食品需申报。出关后取行李，换航站楼（国际→国内Domestic约步行15min或免费接驳车）"
+    },
+    {
+     "name": "奥克兰机场中转休息",
+     "time": "06:30-09:30",
+     "duration": "3h",
+     "transport": "步行",
+     "note": "国内航站楼出发区有咖啡厅和座椅。可去机场免税店逛逛（凌晨营业），或在安静角落补觉"
+    },
+    {
+     "name": "✈️【已出票】JQ297 奥克兰→皇后镇",
+     "time": "10:30-12:20",
+     "duration": "1h50m",
+     "transport": "Jetstar国内航班·已出票￥463",
+     "note": "奥克兰国内航站楼出发，靠右侧窗看南岛雪山美景"
+    },
+    {
+     "name": "皇后镇机场取车+采购",
+     "time": "12:30-13:30",
+     "duration": "1h",
+     "transport": "租车",
+     "note": "推荐GO Rentals/Omega/Apex。⚠️ 确认雪地胎+防滑链。超市补给：机场附近Countdown/FreshChoice买水/零食/早餐食材"
+    },
+    {
+     "name": "入住民宿+休整",
+     "time": "13:30-15:00",
+     "duration": "1.5h",
+     "transport": "自驾",
+     "note": "推荐住Lake Wakatipu湖畔民宿，窗外即雪山湖景"
+    },
+    {
+     "name": "皇后镇湖滨漫步+打卡",
+     "time": "15:00-17:00",
+     "duration": "2h",
+     "transport": "步行",
+     "note": "瓦卡蒂普湖(Lake Wakatipu)+皇后镇花园+码头老栈桥，傍晚光线最佳"
+    },
+    {
+     "name": "🍽️ 晚餐：Fergburger",
+     "time": "17:00-18:00",
+     "duration": "1h",
+     "transport": "步行",
+     "note": ""
+    },
+    {
+     "name": "Skyline天空缆车登顶",
+     "time": "18:00-19:30",
+     "duration": "1.5h",
+     "transport": "步行",
+     "note": "缆车$59/人(纯观景)。鲍勃峰日落全景(8月约17:30日落)，冬季天黑早更易看到星空"
+    },
+    {
+     "name": "🌌 首晚极光查勘",
+     "time": "20:00-22:00",
+     "duration": "2h",
+     "transport": "自驾",
+     "note": "查Aurora App/NOAA Kp预报。若Kp5+且晴→开去Moke Lake或Kelvin Peninsula方向暗处"
+    }
+   ],
+   "tips": [
+    "🎯 皇后镇机场落地坐右侧靠窗位，降落前能看到瓦卡蒂普湖全景！",
+    "🍴 Fergburger($14-18)被称为世界最好吃的汉堡之一，建议错峰(11am或2pm)去不用排1小时",
+    "💡 冬季南岛天黑约5:30pm，每天行车时间要控制在3h以内；皇后镇住市中心可步行，不用租车"
+   ],
+   "photos": [],
+   "shots": [
+    "瓦卡蒂普湖 + 皇后镇花园",
+    "Fergburger 门店",
+    "Skyline 缆车鲍勃峰日落全景"
+   ]
+  },
+  {
+   "day": 8,
+   "date": "2026-08-05",
+   "dateLabel": "8/5",
+   "weekday": "周三",
+   "theme": "🪬 蒂阿瑙·萤火虫星河",
+   "place_en": "Te Anau",
+   "place_zh": "蒂阿瑙",
+   "lat": -45.4143,
+   "lng": 167.718,
+   "weather": {
+    "high": 7,
+    "icon": "rainy",
+    "low": 0
+   },
+   "activities": [
+    {
+     "name": "皇后镇→蒂阿瑙(Te Anau)",
+     "time": "09:00-11:00",
+     "duration": "2h",
+     "transport": "自驾",
+     "note": "走SH6南下约170km。如Crown Range结冰改走绕路"
+    },
+    {
+     "name": "蒂阿瑙小镇漫步",
+     "time": "11:00-12:00",
+     "duration": "1h",
+     "transport": "步行",
+     "note": "湖畔小镇，冬季宁静。Fiordland National Park Visitor Centre可获取路况信息"
+    },
+    {
+     "name": "🍽️ 午餐：The Fat Duck",
+     "time": "12:00-13:00",
+     "duration": "1h",
+     "transport": "步行",
+     "note": ""
+    },
+    {
+     "name": "蒂阿瑙萤火虫洞(Glowworm Caves)",
+     "time": "13:00-15:30",
+     "duration": "2.5h",
+     "transport": "乘船",
+     "note": "RealNZ运营 $145/人含湖上渡轮+洞穴导览+小船划过萤火虫洞。必须提前订！实景远超预期"
+    },
+    {
+     "name": "蒂阿瑙湖畔散步",
+     "time": "16:00-17:00",
+     "duration": "1h",
+     "transport": "步行",
+     "note": "冬季湖面静谧，南岛最深湖泊(417m)"
+    },
+    {
+     "name": "🍽️ 晚餐：Redcliff Café",
+     "time": "18:00",
+     "duration": "1.5h",
+     "transport": "步行",
+     "note": ""
+    },
+    {
+     "name": "🌌 极光备选点",
+     "time": "21:00-23:00",
+     "duration": "",
+     "transport": "自驾",
+     "note": "蒂阿瑙比皇后镇更暗更南，Kp4-5可见极光。开车出镇几公里找暗处"
+    }
+   ],
+   "tips": [
+    "🎯 蒂阿瑙萤火虫洞需提前预订(RealNZ)，洞内全程禁止拍照；Glowworm Cave比Waitomo人少体验更好",
+    "🍴 Te Anau的Sandfly Cafe和Redcliff Restaurant都有本地鹿肉和野味",
+    "💡 冬季雪链强制随车携带！Te Anau到Milford公路(SH94)全程无加油站无信号，必须在Te Anau加满油"
+   ],
+   "photos": [],
+   "shots": [
+    "蒂阿瑙湖畔",
+    "萤火虫洞 (洞内禁拍, 仅文字记录)",
+    "蒂阿瑙星空 / 极光"
+   ]
+  },
+  {
+   "day": 9,
+   "date": "2026-08-06",
+   "dateLabel": "8/6",
+   "weekday": "周四",
+   "theme": "🏔️ 米尔福德峡湾·世界第八大奇迹",
+   "place_en": "Milford Sound",
+   "place_zh": "米尔福德峡湾",
+   "lat": -44.6414,
+   "lng": 167.8974,
+   "weather": {
+    "high": 6,
+    "icon": "rainy",
+    "low": -1
+   },
+   "activities": [
+    {
+     "name": "出发前检查",
+     "time": "06:00-06:30",
+     "duration": "30min",
+     "transport": "",
+     "note": "⚠️ 必备：装防滑链、查milfordroad.co.nz路况、加满油。冬季建议9:00后出发(太阳升起后冰化)"
+    },
+    {
+     "name": "蒂阿瑙→米尔福德峡湾(SH94)",
+     "time": "06:30-08:30",
+     "duration": "2h",
+     "transport": "自驾120km",
+     "note": "全程120km。必经Homer Tunnel(单车道隧道，海拔940m)。冬季必须携带防滑链，无视标识罚款$750！沿途停 The Chasm看急流"
+    },
+    {
+     "name": "🚢 峡湾巡航",
+     "time": "09:00-11:00",
+     "duration": "2h",
+     "transport": "游船",
+     "note": "推荐RealNZ Signature $175/人(1h45min)或Cruise Milford $189。看Mitre Peak+Stirling瀑布+海豹。⚠️ 冬季下雨反而瀑布更壮观——上百条瀑布从山崖倾泻"
+    },
+    {
+     "name": "米尔福德码头拍照",
+     "time": "11:00-11:30",
+     "duration": "30min",
+     "transport": "步行",
+     "note": "水下观测室(免费)看黑珊瑚。码头周边拍照"
+    },
+    {
+     "name": "返回蒂阿瑙",
+     "time": "11:30-13:30",
+     "duration": "2h",
+     "transport": "自驾",
+     "note": "原路返回，注意下山路段"
+    },
+    {
+     "name": "🍽️ 午餐：The Ranch Bar & Grill",
+     "time": "13:30-14:30",
+     "duration": "1h",
+     "transport": "步行",
+     "note": ""
+    },
+    {
+     "name": "蒂阿瑙自由活动/休息",
+     "time": "15:00-17:00",
+     "duration": "2h",
+     "transport": "步行",
+     "note": "冬季天黑早(17:15日落)，可去Fiordland Cinema看纪录片"
+    },
+    {
+     "name": "🍽️ 晚餐：The Fat Duck(二刷或另选)",
+     "time": "18:00",
+     "duration": "1.5h",
+     "transport": "步行",
+     "note": ""
+    },
+    {
+     "name": "🌌 极光备选",
+     "time": "20:00",
+     "duration": "",
+     "transport": "自驾",
+     "note": "查看今夜预报"
+    }
+   ],
+   "tips": [
+    "🎯 米尔福德峡湾下雨天反而更好看——瀑布更大更壮观！早班船(8am)游客最少，能看到海豹",
+    "🍴 游船上的自助餐一般($45)，建议自备午餐；Real Journeys和Southern Discoveries是两大船公司",
+    "💡 冬季Homer Tunnel偶尔关闭，出发前查NZTA交通网；全程手机无信号"
+   ],
+   "photos": [],
+   "shots": [
+    "米尔福德峡湾 Mitre Peak",
+    "峡湾瀑布群",
+    "Homer Tunnel 沿途雪山"
+   ]
+  },
+  {
+   "day": 10,
+   "date": "2026-08-07",
+   "dateLabel": "8/7",
+   "weekday": "周五",
+   "theme": "🌿 瓦纳卡·孤独的树",
+   "place_en": "Wanaka",
+   "place_zh": "瓦纳卡",
+   "lat": -44.7,
+   "lng": 169.15,
+   "weather": {
+    "high": 8,
+    "icon": "partlyCloudy",
+    "low": 0
+   },
+   "activities": [
+    {
+     "name": "蒂阿瑙→皇后镇→瓦纳卡",
+     "time": "09:00-12:00",
+     "duration": "3h",
+     "transport": "自驾",
+     "note": "经SH94→SH6约280km。途经皇后镇可短暂停留拍照/午餐。冬季Crown Range可能有冰，如不安全改走SH6绕路"
+    },
+    {
+     "name": "🍽️ 皇后镇午餐：Fergburger(二刷)",
+     "time": "12:00-13:00",
+     "duration": "1h",
+     "transport": "步行",
+     "note": ""
+    },
+    {
+     "name": "克伦威尔(Cromwell)酒庄品酒",
+     "time": "13:00-14:30",
+     "duration": "1.5h",
+     "transport": "自驾",
+     "note": "Central Otago著名产区，推荐酒庄：Mt Difficulty、Rippon(瓦纳卡湖边)、Carrick。品酒套餐约$10-20/人"
+    },
+    {
+     "name": "入住瓦纳卡+休整",
+     "time": "15:00-16:00",
+     "duration": "1h",
+     "transport": "自驾",
+     "note": "推荐湖景住宿"
+    },
+    {
+     "name": "📸 拍那棵孤独的树(That Wanaka Tree)",
+     "time": "16:00-17:00",
+     "duration": "1h",
+     "transport": "步行",
+     "note": "瓦纳卡湖标志！Roys Bay湖中孤树。冬季水位高+雪山倒影绝配。日落前光线最佳"
+    },
+    {
+     "name": "瓦纳卡湖边看日落",
+     "time": "17:00-18:00",
+     "duration": "1h",
+     "transport": "步行",
+     "note": "8月日落约17:30，沿湖散步至Roys Bay"
+    },
+    {
+     "name": "🍽️ 晚餐：Kika",
+     "time": "18:30",
+     "duration": "1.5h",
+     "transport": "步行",
+     "note": ""
+    }
+   ],
+   "tips": [
+    "🎯 Cromwell水果小镇夏季樱桃$10/kg，8月虽然不当季但仍可逛历史街区(免费露天博物馆)",
+    "🍴 Wanaka必吃：Kai Whakapai Cafe湖景座位($18/人)、Francesca's Italian Kitchen披萨($22)；还有Patagonia Chocolates冰淇淋(比皇后镇不排队)",
+    "🎯 孤独树(That Wanaka Tree)上午顺光拍摄最佳，沿湖步行20分钟到"
+   ],
+   "photos": [],
+   "shots": [
+    "That Wanaka Tree 孤独的树",
+    "瓦纳卡湖日落",
+    "Cromwell 酒庄"
+   ]
+  },
+  {
+   "day": 11,
+   "date": "2026-08-08",
+   "dateLabel": "8/8",
+   "weekday": "周六",
+   "theme": "但尼丁·维多利亚建筑巡礼",
+   "place_en": "Dunedin",
+   "place_zh": "但尼丁",
+   "lat": -45.8742,
+   "lng": 170.5036,
+   "weather": {
+    "high": 8,
+    "icon": "cloudy",
+    "low": 2
+   },
+   "activities": [
+    {
+     "name": "瓦纳卡→但尼丁",
+     "time": "09:00-12:00",
+     "duration": "3h",
+     "transport": "自驾210km",
+     "note": "走Cromwell→Alexandra→但尼丁(SH8→SH85)。沿途Clyde小镇可停拍历史石桥"
+    },
+    {
+     "name": "🍽️ 午餐：Moiety",
+     "time": "12:00-13:00",
+     "duration": "1h",
+     "transport": "步行",
+     "note": ""
+    },
+    {
+     "name": "但尼丁火车站+Baldwin St",
+     "time": "13:00-15:00",
+     "duration": "2h",
+     "transport": "步行",
+     "note": "但尼丁火车站——南半球最美火车站(FREE)。Baldwin St——世界最陡街道(斜率1:2.86)，爬上去拍经典照(FREE)"
+    },
+    {
+     "name": "奥塔哥半岛(Otago Peninsula)",
+     "time": "15:00-17:00",
+     "duration": "2h",
+     "transport": "自驾",
+     "note": "Royal Albatross Centre $65/成人看信天翁+海狮。或沿半岛自驾看野生海豹。冬季企鹅活跃度低但信天翁全年可见"
+    },
+    {
+     "name": "🍽️ 晚餐：tītī",
+     "time": "18:00",
+     "duration": "1.5h",
+     "transport": "自驾",
+     "note": ""
+    },
+    {
+     "name": "🌌 极光观测",
+     "time": "21:00-23:00",
+     "duration": "",
+     "transport": "自驾",
+     "note": "但尼丁是南岛主要城市最南端，Kp4-5即可见。最佳点：Tunnel Beach、St Clair海滩或开车向卡特林斯方向"
+    }
+   ],
+   "tips": [
+    "🎯 但尼丁火车站内部马赛克地板非常华丽，免费；Baldwin St最陡斜坡(35°)走上去很喘",
+    "🍴 但尼丁推荐：The Perc咖啡厅、Emperor's Kitchen中餐；本地特色是布拉夫生蚝(3-8月当季！)",
+    "🎯 奥塔哥半岛：皇家信天翁中心($55/人)、黄眼企鹅保护区，冬天企鹅上岸早"
+   ],
+   "photos": [],
+   "shots": [
+    "但尼丁火车站",
+    "Baldwin St 世界最陡街道",
+    "奥塔哥半岛信天翁 / 海狮"
+   ]
+  },
+  {
+   "day": 12,
+   "date": "2026-08-09",
+   "dateLabel": "8/9",
+   "weekday": "周日",
+   "theme": "✨ 特卡波·暗夜保护区",
+   "place_en": "Lake Tekapo",
+   "place_zh": "特卡波湖",
+   "lat": -43.8833,
+   "lng": 170.4833,
+   "weather": {
+    "high": 7,
+    "icon": "sunny",
+    "low": -2
+   },
+   "activities": [
+    {
+     "name": "但尼丁→特卡波",
+     "time": "08:00-11:30",
+     "duration": "3.5h",
+     "transport": "自驾",
+     "note": "SH1→SH8约290km。途经Oamaru(奥马鲁)停30min看维多利亚建筑群+白石建筑(免费)。继续北上到普卡基湖(Lake Pukaki)停车拍蒂芙尼蓝湖景"
+    },
+    {
+     "name": "🍽️ 午餐：Kohan日本餐厅",
+     "time": "11:30-12:30",
+     "duration": "1h",
+     "transport": "步行",
+     "note": ""
+    },
+    {
+     "name": "特卡波湖+好牧羊人教堂",
+     "time": "13:00-17:00",
+     "duration": "2h",
+     "transport": "步行",
+     "note": "好牧羊人教堂(Church of the Good Shepherd)出片标志。沿湖边步道散步。Tekapo Springs温泉$28-32/人(可选)"
+    },
+    {
+     "name": "入住+休整",
+     "time": "17:00-18:00",
+     "duration": "1h",
+     "transport": "步行",
+     "note": "特卡波住宿极抢手，提前数月订"
+    },
+    {
+     "name": "🍽️ 晚餐：Dark Sky Diner",
+     "time": "18:00-19:00",
+     "duration": "1h",
+     "transport": "步行",
+     "note": ""
+    },
+    {
+     "name": "⭐ Aoraki Mackenzie暗夜保护区观星",
+     "time": "20:00-22:00",
+     "duration": "2h",
+     "transport": "步行",
+     "note": "Mt John天文台观星团$155-185/人(1.5hr)。或免费裸眼看银河——南半球最佳星空，金级暗夜保护区。8月银河核心肉眼可见"
+    },
+    {
+     "name": "🌌 极光追猎",
+     "time": "22:00-00:00",
+     "duration": "",
+     "transport": "自驾",
+     "note": "特卡波也是顶级极光点。好牧羊人教堂方向拍极光+教堂剪影经典构图"
+    }
+   ],
+   "tips": [
+    "🎯 好牧羊人教堂正面人多，走到教堂背面山坡拍湖+教堂+雪山角度更好",
+    "🍴 途经Fairlie必停Fairlie Bakehouse吃肉派($7)，被公认为南岛最好吃的派；Tekapo的Kohan Restaurant三文鱼饭$22",
+    "🎯 蒂卡波温泉(Tekapo Springs)冬天边泡温泉边看雪山，$22/人"
+   ],
+   "photos": [],
+   "shots": [
+    "普卡基湖蒂芙尼蓝湖水",
+    "好牧羊人教堂",
+    "特卡波星空 / 银河"
+   ]
+  },
+  {
+   "day": 13,
+   "date": "2026-08-10",
+   "dateLabel": "8/10",
+   "weekday": "周一",
+   "theme": "🏔️ 库克山·冰川奇观",
+   "place_en": "Aoraki / Mt Cook",
+   "place_zh": "库克山",
+   "lat": -43.595,
+   "lng": 170.1419,
+   "weather": {
+    "high": 3,
+    "icon": "snowy",
+    "low": -4
+   },
+   "activities": [
+    {
+     "name": "特卡波→库克山(Mt Cook/Aoraki)",
+     "time": "08:00-09:00",
+     "duration": "1h",
+     "transport": "自驾",
+     "note": "SH80约100km。普卡基湖(Lake Pukaki)沿途停车至少两次——蒂芙尼蓝湖水+库克山倒影"
+    },
+    {
+     "name": "入住Hermitage Hotel",
+     "time": "09:00-10:00",
+     "duration": "1h",
+     "transport": "步行",
+     "note": "库克山村唯一的正式酒店，注意：Panorama Room高级餐厅5/9-9/15关闭！替代去Alpine Restaurant自助餐或Old Mountaineers Café"
+    },
+    {
+     "name": "Hooker Valley Track徒步",
+     "time": "10:00-11:30",
+     "duration": "1.5h",
+     "transport": "步行",
+     "note": "10km往返轻松步道，3座吊桥+冰川湖+冰山，终点看库克山倒影。新西兰最值的免费活动！冰爪视雪况而定"
+    },
+    {
+     "name": "🍽️ 午餐：Old Mountaineers Café",
+     "time": "11:30-12:30",
+     "duration": "1h",
+     "transport": "步行",
+     "note": ""
+    },
+    {
+     "name": "🚁 塔斯曼冰川直升机/景观飞行",
+     "time": "13:00-15:00",
+     "duration": "30min-1h",
+     "transport": "直升机",
+     "note": "$395-545/人(30min+冰川降落)。天气好必做！从空中看塔斯曼冰川+雪地着陆。极端天气可能取消"
+    },
+    {
+     "name": "Kea Point短徒步",
+     "time": "15:00-16:00",
+     "duration": "1h",
+     "transport": "步行",
+     "note": "短程步道(往返1h)至穆勒冰川观景台"
+    },
+    {
+     "name": "🍽️ 晚餐：Alpine Restaurant自助餐",
+     "time": "18:00",
+     "duration": "1.5h",
+     "transport": "步行",
+     "note": ""
+    },
+    {
+     "name": "🌌 极光之王",
+     "time": "20:00-22:00",
+     "duration": "2h",
+     "transport": "步行",
+     "note": "南岛最暗区域，光污染≈0。Big Sky Stargazing观星团$159/人(75min)或酒店门口裸眼银河。8/10接近新月——极暗，极光概率全行程最高！"
+    }
+   ],
+   "tips": [
+    "🎯 Hooker Valley Track全程往返3h，路况好适合冬季，终点看冰山湖和浮冰",
+    "🍴 Mt Cook Hermitage酒店的自助餐$55/人，性价比一般，建议自备",
+    "💡 冬季进库克山注意路况，出发前查NZTA；步道有冰时建议带冰爪"
+   ],
+   "photos": [],
+   "shots": [
+    "Hooker Valley Track 吊桥 + 冰川湖",
+    "库克山倒影",
+    "直升机冰川降落雪地"
+   ]
+  },
+  {
+   "day": 14,
+   "date": "2026-08-11",
+   "dateLabel": "8/11",
+   "weekday": "周二",
+   "theme": "✈️ 跨岛·基督城→飞奥克兰",
+   "place_en": "Hamilton",
+   "place_zh": "哈密尔顿",
+   "lat": -37.787,
+   "lng": 175.2793,
+   "weather": {
+    "high": 5,
+    "icon": "cloudy",
+    "low": -2
+   },
+   "activities": [
+    {
+     "name": "库克山晨拍",
+     "time": "07:00-07:30",
+     "duration": "30min",
+     "transport": "步行",
+     "note": "晨光中的库克山金山"
+    },
+    {
+     "name": "库克山→基督城",
+     "time": "08:00-11:30",
+     "duration": "3.5h",
+     "transport": "自驾330km",
+     "note": "SH80→SH8→SH1。Fairlie小镇买著名肉派——Fairlie Bakehouse($6-8/个，南岛最出名肉派店)"
+    },
+    {
+     "name": "🍽️ 午餐：Fairlie Bakehouse",
+     "time": "11:30-12:00",
+     "duration": "30min",
+     "transport": "步行",
+     "note": ""
+    },
+    {
+     "name": "基督城机场还车",
+     "time": "12:00-12:30",
+     "duration": "30min",
+     "transport": "自驾",
+     "note": "南岛租车结束。注意加油+清洁"
+    },
+    {
+     "name": "基督城→飞奥克兰",
+     "time": "14:00-15:30",
+     "duration": "1.5h",
+     "transport": "飞机",
+     "note": "新西兰航空/Jetstar NZD$100-180/人"
+    },
+    {
+     "name": "奥克兰机场取北岛租车",
+     "time": "15:30-16:30",
+     "duration": "1h",
+     "transport": "租车",
+     "note": "GO Rentals/Avis/Ezi等。取车后直接往南方向开"
+    },
+    {
+     "name": "自驾前往哈密尔顿方向",
+     "time": "17:00-18:30",
+     "duration": "1.5h",
+     "transport": "自驾",
+     "note": "奥克兰→哈密尔顿约1.5h(SH1南下)。可住哈密尔顿或中途剑桥小镇"
+    },
+    {
+     "name": "🍽️ 晚餐：Gothenburg(哈密尔顿)",
+     "time": "18:30",
+     "duration": "1.5h",
+     "transport": "步行",
+     "note": ""
+    }
+   ],
+   "tips": [
+    "🎯 基督城植物园(免费)和Riverside Market值得停，教堂广场的纸板教堂是地震后重建标志",
+    "🍴 Christchurch推荐：Riverside Market的越南碗$15、Bessie牛排$35；当地特产是Canterbury羊肉",
+    "💡 基督城飞奥克兰约1.5h，选择Jetstar或纽航；预留3h到机场还车Check-in"
+   ],
+   "photos": [],
+   "shots": [
+    "基督城植物园 / 纸板教堂",
+    "Fairlie Bakehouse 肉派",
+    "哈密尔顿河畔夜景"
+   ]
+  },
+  {
+   "day": 15,
+   "date": "2026-08-12",
+   "dateLabel": "8/12",
+   "weekday": "周三",
+   "theme": "哈密尔顿花园·世界花园集锦",
+   "place_en": "Hamilton Gardens",
+   "place_zh": "哈密尔顿花园",
+   "lat": -37.8033,
+   "lng": 175.2889,
+   "weather": {
+    "high": 14,
+    "icon": "partlyCloudy",
+    "low": 7
+   },
+   "activities": [
+    {
+     "name": "休息+brunch",
+     "time": "09:00-10:00",
+     "duration": "1h",
+     "transport": "步行",
+     "note": "节奏放慢，为南岛8天自驾后补充体力"
+    },
+    {
+     "name": "前往哈密尔顿花园",
+     "time": "10:00-10:30",
+     "duration": "30min",
+     "transport": "自驾",
+     "note": "离市区仅10min"
+    },
+    {
+     "name": "Hamilton Gardens",
+     "time": "10:30-13:30",
+     "duration": "3h",
+     "transport": "步行",
+     "note": "⚠️ 进入Enclosed Gardens收费$20/人(非哈密尔顿居民)，外圈公园免费。分国主题花园：日式/意式/中式/印度/毛利，每个完全不同风格，巨出片！"
+    },
+    {
+     "name": "🍽️ 午餐：Hayes Common",
+     "time": "13:30-14:30",
+     "duration": "1h",
+     "transport": "自驾",
+     "note": ""
+    },
+    {
+     "name": "怀卡托河畔散步",
+     "time": "15:00-16:00",
+     "duration": "1h",
+     "transport": "步行",
+     "note": "Riverside Walk从市区到花园的沿河步道"
+    },
+    {
+     "name": "前往Matamata方向",
+     "time": "16:00-16:40",
+     "duration": "40min",
+     "transport": "自驾",
+     "note": "住Matamata附近民宿，方便明早去霍比屯"
+    },
+    {
+     "name": "🍽️ 晚餐：Matamata镇简餐",
+     "time": "18:00",
+     "duration": "1h",
+     "transport": "步行",
+     "note": ""
+    }
+   ],
+   "tips": [
+    "🎯 Hamilton Gardens免费入园，日本园和意大利园最出片，冬季游客很少",
+    "🍴 Hamilton的Papa's Cafe推荐早午餐；如果想吃中餐，市中心有几家不错",
+    "💡 哈密尔顿花园冬季部分植物可能凋零，温室区不受季节影响一样好看"
+   ],
+   "photos": [],
+   "shots": [
+    "汉密尔顿花园日式园",
+    "意大利园",
+    "怀卡托河畔步道"
+   ]
+  },
+  {
+   "day": 16,
+   "date": "2026-08-13",
+   "dateLabel": "8/13",
+   "weekday": "周四",
+   "theme": "🏡 霍比屯+🌋 罗托鲁瓦地热",
+   "place_en": "Hobbiton · Matamata",
+   "place_zh": "霍比屯 · 玛塔玛塔",
+   "lat": -37.819,
+   "lng": 175.767,
+   "weather": {
+    "high": 13,
+    "icon": "rainy",
+    "low": 6
+   },
+   "activities": [
+    {
+     "name": "Matamata→霍比屯",
+     "time": "08:30-09:15",
+     "duration": "45min",
+     "transport": "自驾",
+     "note": "霍比屯(Hobbiton)在Matamata镇外。"
+    },
+    {
+     "name": "在Shire's Rest换票",
+     "time": "09:00-09:30",
+     "duration": "30min",
+     "transport": "步行",
+     "note": "提前15min到Shire's Rest服务中心报到"
+    },
+    {
+     "name": "🏡 霍比屯导览",
+     "time": "09:30-12:00",
+     "duration": "2.5h",
+     "transport": "大巴导览",
+     "note": "Signature Tour $130/人。坐大巴进电影片场，看Bag End、Party Tree、绿龙酒馆。⚠️ 必须提前订票(hobbitontours.com)！绿龙酒馆免费姜啤"
+    },
+    {
+     "name": "🍽️ 午餐：Green Dragon Inn(含)",
+     "time": "12:00-13:00",
+     "duration": "1h",
+     "transport": "步行",
+     "note": ""
+    },
+    {
+     "name": "霍比屯→罗托鲁瓦",
+     "time": "13:00-14:00",
+     "duration": "1h",
+     "transport": "自驾",
+     "note": "SH36→SH5约75km"
+    },
+    {
+     "name": "🌋 Te Puia地热公园",
+     "time": "14:30-16:30",
+     "duration": "2h",
+     "transport": "步行",
+     "note": "Te Rā Guided Day Experience $105/人含Pōhutu间歇泉(喷高达30m)+Kiwi鸟馆+毛利艺术雕刻学校。每天9:00-17:00"
+    },
+    {
+     "name": "Redwoods Treewalk",
+     "time": "16:30-17:30",
+     "duration": "1h",
+     "transport": "步行",
+     "note": "红木森林空中步道$45/人(白天)，如果选夜间灯光$45/人。28座吊桥穿行于百米红杉林间"
+    },
+    {
+     "name": "休整+换酒店",
+     "time": "17:30-18:00",
+     "duration": "30min",
+     "transport": "自驾",
+     "note": "入住罗托鲁瓦温泉度假村，享受天然硫磺温泉"
+    },
+    {
+     "name": "🔥 毛利文化晚宴",
+     "time": "18:30-21:00",
+     "duration": "2.5h",
+     "transport": "接驳",
+     "note": ""
+    }
+   ],
+   "tips": [
+    "🎯 霍比屯门票需提前预订($89/人)，下午团光照最好，导游会教拍照角度",
+    "🍴 罗托鲁瓦Hāngī毛利传统地热餐($65/人)必体验，含歌舞表演；市区Giovanni's意大利菜也不错",
+    "💡 罗托鲁瓦全城有硫磺味，带换洗衣物因为泡温泉后衣服会有味；波西米亚温泉(Bohemian Springs)推荐"
+   ],
+   "photos": [],
+   "shots": [
+    "霍比屯 Bag End / 绿龙酒馆",
+    "Te Puia Pōhutu 间歇泉",
+    "Redwoods Treewalk 红杉林"
+   ]
+  },
+  {
+   "day": 17,
+   "date": "2026-08-14",
+   "dateLabel": "8/14",
+   "weekday": "周五",
+   "theme": "🌋 汤加里罗/陶波·告别日",
+   "place_en": "Lake Taupo",
+   "place_zh": "陶波湖",
+   "lat": -38.6857,
+   "lng": 176.0702,
+   "weather": {
+    "high": 11,
+    "icon": "cloudy",
+    "low": 4
+   },
+   "activities": [
+    {
+     "name": "📌 方案A：汤加里罗穿越(体力型)",
+     "time": "06:00",
+     "duration": "8h",
+     "transport": "向导团接送",
+     "note": "Winter Guided Walk $345-469/人(Adrift/Tongariro Guided Walks)含冰爪冰镐头盔+交通。⚠️ 8月必须向导！约6:30集合，8-9h徒步。雪景火山出片度极高"
+    },
+    {
+     "name": "📌 方案B：陶波湖(轻松型)",
+     "time": "09:00",
+     "duration": "4h",
+     "transport": "自驾2h",
+     "note": "推荐方案B除非体力非常好——自驾到Taupo: Huka Falls(免费)看蓝绿色急流→陶波湖毛利岩刻游船(可选$45)→Edgewater午餐"
+    },
+    {
+     "name": "🍽️ 方案B午餐：Edgewater Restaurant",
+     "time": "12:00",
+     "duration": "1h",
+     "transport": "步行",
+     "note": ""
+    },
+    {
+     "name": "返回奥克兰",
+     "time": "15:00-18:00",
+     "duration": "3h",
+     "transport": "自驾",
+     "note": "陶波→奥克兰约3h(SH1)。Desert Road冬季可能有冰，注意驾驶。或方案A穿越结束后向导车直接送回"
+    },
+    {
+     "name": "入住+休整",
+     "time": "18:00-19:00",
+     "duration": "1h",
+     "transport": "步行",
+     "note": "住奥克兰Viaduct Harbour或Britomart区域"
+    },
+    {
+     "name": "🍽️ 告别晚餐：Boda",
+     "time": "19:30",
+     "duration": "2h",
+     "transport": "步行",
+     "note": ""
+    }
+   ],
+   "tips": [
+    "🎯 Tongariro冬季雪花封山，Alpine Crossing步道关闭，但可以在山脚停车场拍照，雪山+火山口非常壮观",
+    "🍴 Taupo的Replete Cafe($20)湖景早午餐推荐；本地特产是虾——Huka Prawn Park的淡水虾有名",
+    "💡 Taupo湖是新西兰最大湖，面积和新加坡差不多；Huka Falls水量极大，免费且震撼"
+   ],
+   "photos": [],
+   "shots": [
+    "汤加里罗雪山 (山脚)",
+    "Huka Falls 蓝绿急流",
+    "陶波湖日落"
+   ]
+  },
+  {
+   "day": 18,
+   "date": "2026-08-15",
+   "dateLabel": "8/15",
+   "weekday": "周六",
+   "theme": "✈️ 奥克兰→杭州",
+   "place_en": "Auckland",
+   "place_zh": "奥克兰",
+   "lat": -36.8485,
+   "lng": 174.7633,
+   "weather": {
+    "high": 15,
+    "icon": "partlyCloudy",
+    "low": 10
+   },
+   "activities": [
+    {
+     "name": "起床+行李打包",
+     "time": "07:00-08:00",
+     "duration": "1h",
+     "transport": "步行",
+     "note": "检查所有行李，确保无违禁品"
+    },
+    {
+     "name": "还北岛租车",
+     "time": "08:00-08:30",
+     "duration": "30min",
+     "transport": "自驾",
+     "note": "奥克兰机场还车，加油+清空车内物品"
+    },
+    {
+     "name": "最后采购",
+     "time": "08:30-10:30",
+     "duration": "2h",
+     "transport": "步行",
+     "note": "奥克兰机场附近购物或DFS免税店：羊毛制品、Manuka蜂蜜、Macpac户外、Kiwi纪念品"
+    },
+    {
+     "name": "🍽️ 机场早餐",
+     "time": "10:30-11:00",
+     "duration": "30min",
+     "transport": "步行",
+     "note": ""
+    },
+    {
+     "name": "✈️ 国际航班→杭州",
+     "time": "11:00",
+     "duration": "",
+     "transport": "飞机",
+     "note": "⚠️ 提前3h到机场！中国海关申报：乳制品/蜂蜜/羊毛制品需申报。机票约¥3000-5000/人(视预订时间)"
+    }
+   ],
+   "tips": [
+    "🎯 奥克兰Sky Tower($39/人)登顶看最后一个城市全景；Viaduct Harbour港口散步很舒服",
+    "🍴 奥克兰必吃：Depot生蚝$4/个、Federal Delicatessen熏牛肉三明治$22",
+    "💡 奥克兰国际机场退税：在同一家店消费$100+可以退GST(约13%)；安检后有免税店可买最后伴手礼"
+   ],
+   "photos": [],
+   "shots": [
+    "奥克兰 Sky Tower",
+    "Viaduct Harbour 港口",
+    "机场最后一杯 Flat White"
+   ]
+  }
+ ]
+}
