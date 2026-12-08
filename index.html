@@ -3,49 +3,64 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Suning Liu — 澳新旅行日记 · Australia &amp; New Zealand Travel Diary</title>
-<meta name="description" content="Suning Liu's 18-day Australia & New Zealand travel diary, 29 Jul – 15 Aug 2026: Sydney, Melbourne, Queenstown, Milford Sound, Mt Cook, Rotorua and more. A photo travel blog.">
-<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<title>澳新十八天 · Eighteen Days — Suning Liu</title>
+<meta name="description" content="Suning Liu's 18-day Australia & New Zealand travel journal, 29 Jul – 15 Aug 2026: Sydney, Melbourne, Queenstown, Milford Sound, Mt Cook, Rotorua and more.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,600;1,9..144,300;1,9..144,400&family=Inter:wght@400;500;600&family=Noto+Serif+SC:wght@400;600;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<header class="masthead">
-  <div class="wrap">
-    <p class="eyebrow" data-i18n="eyebrow">18 天 · 澳大利亚 &amp; 新西兰 · 2026-07-29 — 2026-08-15</p>
-    <h1>澳新旅行日记</h1>
-    <p class="masthead-sub">Australia &amp; New Zealand Travel Diary</p>
-    <p class="byline">Suning Liu · 4 人朋友团 · 悉尼 → 墨尔本 → 南岛 → 北岛 → 奥克兰</p>
-    <div class="header-actions">
-      <button id="langToggle" type="button">English</button>
-      <a class="back" href="https://suning.xyz.ci" data-i18n="back">← 回到个人网站</a>
-    </div>
-  </div>
+<div id="progress" aria-hidden="true"></div>
+
+<header id="topbar">
+  <a class="brand" href="#top">S. LIU <span>— Travel Journal</span></a>
+  <nav>
+    <a href="#contents" data-i18n="navContents">目录</a>
+    <a href="https://suning.xyz.ci" data-i18n="navBack">个人网站</a>
+    <button id="langToggle" type="button">English</button>
+  </nav>
 </header>
 
-<main class="wrap">
-  <section class="route" id="routeSection" aria-label="Route map">
-    <div class="route-head">
-      <h2 class="route-title" data-i18n="routeTitle">🗺️ 行程路线 · 18 天</h2>
-      <button id="mapToggle" type="button" aria-expanded="true" data-i18n="mapCollapse">收起地图 ↑</button>
+<!-- ============ HERO ============ -->
+<section id="top" class="hero">
+  <div class="hero-stars" aria-hidden="true"></div>
+  <div class="hero-inner">
+    <p class="hero-eyebrow" data-i18n="heroEyebrow">A TRAVEL JOURNAL · 旅行日记 · 2026</p>
+    <h1><span class="h-zh">澳新十八天</span><span class="h-en">Eighteen Days,<br>Two Islands</span></h1>
+    <p class="hero-route">Sydney → Melbourne → Queenstown → Milford Sound → Wanaka → Dunedin → Lake Tekapo → Aoraki / Mt Cook → Christchurch → Hamilton → Hobbiton → Rotorua → Lake Taupo → Auckland</p>
+    <div class="hero-meta">
+      <span>2026-07-29 — 2026-08-15</span><i>·</i>
+      <span data-i18n="heroMetaDays">18 天 · 4 人朋友团</span><i>·</i>
+      <span>Suning Liu</span>
     </div>
-    <div id="mapWrap">
-      <div id="map"></div>
-      <p class="map-hint" data-i18n="mapHint">点地图上的数字，跳到那一天的日记。 / Tap a number on the map to jump to that day.</p>
-    </div>
-  </section>
+  </div>
+  <a class="scroll-cue" href="#contents" aria-label="Scroll to contents"><span data-i18n="scrollCue">向下翻阅</span><b>↓</b></a>
+</section>
 
-  <nav id="dayChips" aria-label="Days"></nav>
-
-  <div id="feed" aria-live="polite"></div>
-</main>
-
-<footer class="site-footer">
+<!-- ============ CONTENTS ============ -->
+<section id="contents" class="contents">
   <div class="wrap">
-    <p>© 2026 Suning Liu · <span data-i18n="footNote">照片由作者拍摄，陆续上传中。 / Photos by the author, being uploaded.</span></p>
+    <p class="sec-kicker" data-i18n="contentsKicker">CONTENTS · 目录</p>
+    <h2 class="sec-title" data-i18n="contentsTitle">十八章，一条线</h2>
+    <ol id="contentsList" class="contents-list"></ol>
+  </div>
+</section>
+
+<!-- ============ JOURNAL ============ -->
+<main id="journal"></main>
+
+<!-- ============ COLOPHON ============ -->
+<footer class="colophon">
+  <div class="wrap">
+    <p class="colo-mark">✳</p>
+    <p class="colo-title" data-i18n="coloTitle">澳新十八天</p>
+    <p class="colo-text" data-i18n="coloText">照片由作者拍摄，陆续上传中。行程、价格与贴士以出发前整理为准，仅供参考。</p>
+    <p class="colo-text-en">Photographs by Suning Liu — being uploaded. Itinerary, prices and tips as planned before departure.</p>
+    <p class="colo-links"><a href="https://suning.xyz.ci" data-i18n="coloBack">← 回到个人网站</a><a href="#top" data-i18n="coloTop">回到开头 ↑</a></p>
   </div>
 </footer>
 
-<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

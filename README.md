@@ -10,14 +10,17 @@ Live site: **https://suning.kz.ci** (GitHub Pages, custom domain via freedns.my)
 ## How it works
 
 - Plain static site — no build step. `index.html` + `styles.css` + `app.js` + `data/trip.json`.
-- Magazine blog layout: all 18 days render as article cards in one scrollable
-  feed. Each day has a LARGE hero cover (the first photo in `trip.json`, or an
-  elegant placeholder until photos arrive), diary headline, itinerary timeline,
-  local tips and a small photo gallery grid. No click-to-open panel.
-- Slim route strip at the top: [Leaflet](https://leafletjs.com/) + OpenStreetMap
-  tiles, no API key, ~220px tall and collapsible. One numbered marker per day;
-  click a marker (or a day chip in the sticky nav) to jump to that day's article.
-  Scrolling the feed highlights the current day's chip and marker.
+- Editorial scroll-journal layout (redesigned 2026-12-09 with full design freedom):
+  full-screen dusk-gradient hero → typographic contents index (18 chapters) →
+  18 chapters in one flowing scroll. Each chapter opens with an art-directed
+  gradient cover plate (first photo in `trip.json`, or a per-location gradient
+  with the place name in large serif until photos arrive), then a serif
+  itinerary timeline, "field notes" tips, and a shot-list gallery grid.
+  Days 8 / 12 / 13 (glowworm cave, Tekapo dark sky, Mt Cook aurora) render as
+  dark "night" chapters. No map — the route lives in the hero route line and
+  the contents list. Bilingual 中/EN toggle; reveal-on-scroll; scroll progress bar.
+- Warm bone paper, ink text, one terracotta accent. Display type: Fraunces +
+  Noto Serif SC (Google Fonts).
 - Bilingual chrome: 中文 / English toggle (diary content is written in Chinese
   with English place names).
 - Deployed by GitHub Actions (`.github/workflows/deploy.yml`) on every push to `main`.
