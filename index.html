@@ -1,66 +1,407 @@
 <!DOCTYPE html>
-<html lang="zh">
+<html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>澳新十八天 · Eighteen Days — Suning Liu</title>
-<meta name="description" content="Suning Liu's 18-day Australia & New Zealand travel journal, 29 Jul – 15 Aug 2026: Sydney, Melbourne, Queenstown, Milford Sound, Mt Cook, Rotorua and more.">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Suning Liu — Photographs</title>
+<meta name="description" content="Photographs of mountains, coasts and harbour light in Aotearoa New Zealand, by Suning Liu （奥克兰的苏里）.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,600;1,9..144,300;1,9..144,400&family=Inter:wght@400;500;600&family=Noto+Serif+SC:wght@400;600;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#eef0f1; --ink:#14161a; --grey:#7c828a; --faint:#a8adb4;
+  --dot:rgba(20,22,26,.13); --hi:#d9f73c; --line:rgba(20,22,26,.16);
+}
+body.dark{ --bg:#101214; --ink:#eceef0; --grey:#9aa0a8; --faint:#5d646d; --dot:rgba(236,238,240,.14); --line:rgba(236,238,240,.18); }
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%}
+body{
+  background:var(--bg); color:var(--ink);
+  font-family:Inter,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;
+  overflow:hidden; -webkit-font-smoothing:antialiased;
+  background-image:radial-gradient(var(--dot) 1px, transparent 1.1px);
+  background-size:26px 26px;
+  transition:background-color .5s,color .5s;
+}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--hi);color:#14161a}
+
+/* ---------- header ---------- */
+header{
+  position:fixed;inset:0 0 auto 0;z-index:40;
+  display:flex;align-items:flex-start;justify-content:space-between;
+  padding:20px 26px;pointer-events:none;
+}
+header>*{pointer-events:auto}
+.logo{font-family:Caveat,cursive;font-size:34px;line-height:.9;font-weight:600;transform:rotate(-2deg)}
+.logo small{display:block;font-family:Inter,sans-serif;font-size:9px;letter-spacing:.32em;color:var(--grey);margin-top:5px;transform:rotate(2deg)}
+.controls{display:flex;flex-direction:column;align-items:center;gap:9px;padding-top:4px}
+.modes{display:flex;gap:18px;align-items:center}
+.mode-btn{display:flex;flex-direction:column;align-items:center;gap:5px;font-size:9px;letter-spacing:.22em;color:var(--grey);text-transform:uppercase}
+.mode-btn .dots{display:grid;gap:2.5px}
+.mode-btn .dots i{width:3.5px;height:3.5px;border-radius:50%;background:var(--faint);display:block}
+.mode-btn.sheet .dots{grid-template-columns:repeat(3,3.5px)}
+.mode-btn.strip .dots{grid-template-columns:repeat(5,3.5px)}
+.mode-btn.solo .dots{grid-template-columns:repeat(1,3.5px)}
+.mode-btn.active{color:var(--ink)}
+.mode-btn.active .dots i{background:var(--ink)}
+.sorts{display:flex;gap:16px;font-size:11px;color:var(--grey)}
+.sorts button{color:var(--grey);padding-bottom:2px;border-bottom:1px solid transparent}
+.sorts button.active{color:var(--ink);border-bottom-color:var(--ink)}
+.head-right{display:flex;align-items:center;gap:20px;padding-top:8px;font-size:12px}
+.head-right button,.head-right a{color:var(--grey)}
+.head-right button:hover,.head-right a:hover{color:var(--ink)}
+#darkToggle{width:15px;height:15px;border-radius:50%;border:1.5px solid var(--grey);background:linear-gradient(90deg,var(--ink) 50%,transparent 50%)}
+.hint{
+  position:fixed;left:26px;bottom:20px;z-index:30;font-size:10px;letter-spacing:.18em;
+  color:var(--faint);text-transform:uppercase;pointer-events:none;
+}
+.count{
+  position:fixed;right:26px;bottom:20px;z-index:30;font-size:10px;letter-spacing:.18em;
+  color:var(--faint);text-transform:uppercase;pointer-events:none;text-align:right;
+}
+
+/* ---------- sheet ---------- */
+#sheetView{position:fixed;inset:0;cursor:grab;touch-action:none}
+#sheetView.dragging{cursor:grabbing}
+#canvas{position:absolute;left:0;top:0;will-change:transform}
+.tile{position:absolute;left:0;top:0}
+.ph{position:absolute;cursor:pointer}
+.ph img{display:block;width:100%;height:auto;user-select:none;-webkit-user-drag:none}
+.cap{margin-top:7px;font-size:11.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cap b{font-weight:600;padding:0 2px;margin-left:-2px}
+.cap span{color:var(--grey);margin-left:5px}
+.ph:hover .cap b{background:var(--hi);color:#14161a}
+
+/* ---------- strip ---------- */
+#stripView{position:fixed;inset:0;display:none;overflow-x:auto;overflow-y:hidden;scrollbar-width:none}
+#stripView::-webkit-scrollbar{display:none}
+#stripInner{display:flex;align-items:flex-end;gap:64px;height:100%;padding:0 12vw;width:max-content}
+.strip-item{flex:none;cursor:pointer;padding-bottom:16vh}
+.strip-item img{display:block;height:36vh;width:auto;user-select:none;-webkit-user-drag:none}
+.strip-item:hover .cap b{background:var(--hi);color:#14161a}
+
+/* ---------- solo ---------- */
+#soloView{position:fixed;inset:0;display:none;z-index:20}
+#soloImgWrap{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;padding:84px 340px 56px 110px}
+#soloImg{max-width:100%;max-height:100%;display:block;cursor:pointer;box-shadow:none}
+#soloMeta{position:absolute;right:64px;top:50%;transform:translateY(-50%);width:230px}
+#soloMeta .no{font-size:11px;letter-spacing:.2em;color:var(--grey)}
+#soloMeta h1{font-family:Newsreader,Georgia,serif;font-weight:500;font-size:31px;line-height:1.12;margin:10px 0 14px}
+#soloMeta .place{font-size:12.5px;color:var(--grey)}
+#soloMeta .params{font-size:11.5px;color:var(--faint);margin-top:7px;letter-spacing:.04em}
+#soloProgress{
+  position:absolute;left:30px;top:50%;transform:translateY(-50%) rotate(180deg);
+  writing-mode:vertical-rl;font-size:11px;letter-spacing:.3em;color:var(--grey);
+}
+.solo-nav{position:absolute;bottom:52px;display:flex;gap:26px;font-size:12px;color:var(--grey);left:110px}
+.solo-nav button{color:var(--grey)} .solo-nav button:hover{color:var(--ink)}
+#cursorTag{
+  position:fixed;z-index:60;pointer-events:none;font-size:11px;font-weight:600;
+  background:var(--hi);color:#14161a;padding:2px 7px;display:none;transform:translate(14px,14px);
+}
+.fade{animation:fade .55s ease both}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+#soloImgWrap.fade{animation:fade .55s ease both}
+
+/* ---------- about ---------- */
+#aboutView{position:fixed;inset:0;display:none;z-index:25;overflow-y:auto;background:var(--bg);
+  background-image:radial-gradient(var(--dot) 1px, transparent 1.1px);background-size:26px 26px}
+.about-grid{display:grid;grid-template-columns:110px 1fr 320px;gap:56px;max-width:1380px;margin:0 auto;padding:120px 48px 80px}
+.about-thumbs{display:flex;flex-direction:column;gap:18px}
+.about-thumbs img{width:100%;display:block;cursor:pointer}
+.about-text{font-size:27px;line-height:1.5;font-weight:400;max-width:640px}
+.about-text p+p{margin-top:26px}
+.about-text .zh{font-size:19px;color:var(--grey);line-height:1.75}
+.u{position:relative;white-space:nowrap}
+.u svg{position:absolute;left:-2px;right:-2px;bottom:-5px;width:calc(100% + 4px);height:7px;overflow:visible}
+.u svg path{fill:none;stroke:var(--ink);stroke-width:1.6;stroke-linecap:round}
+.about-side img{width:100%;display:block;filter:grayscale(1)}
+.about-links{margin-top:34px;display:flex;flex-direction:column;gap:8px}
+.about-links a{font-family:Newsreader,Georgia,serif;font-size:30px;line-height:1.2}
+.about-links a:hover{font-style:italic}
+.about-links small{font-family:Inter,sans-serif;font-size:10px;letter-spacing:.22em;color:var(--grey);text-transform:uppercase;margin-bottom:6px}
+
+@media (max-width:820px){
+  header{padding:16px 18px}
+  .logo{font-size:27px}
+  .sorts{display:none}
+  .hint{display:none}
+  #soloImgWrap{padding:96px 18px 150px}
+  #soloMeta{right:18px;left:18px;top:auto;bottom:64px;transform:none;width:auto}
+  #soloMeta h1{font-size:24px;margin:6px 0 8px}
+  #soloProgress{left:14px}
+  .solo-nav{left:18px;bottom:24px}
+  .about-grid{grid-template-columns:1fr;gap:34px;padding:104px 22px 60px}
+  .about-thumbs{flex-direction:row;overflow-x:auto}
+  .about-thumbs img{width:84px;flex:none}
+  .about-text{font-size:21px}
+  .strip-item img{height:30vh}
+  #stripInner{gap:36px;padding:0 8vw}
+}
+</style>
 </head>
 <body>
-<div id="progress" aria-hidden="true"></div>
 
-<header id="topbar">
-  <a class="brand" href="#top">S. LIU <span>— Travel Journal</span></a>
-  <nav>
-    <a href="#contents" data-i18n="navContents">目录</a>
-    <a href="https://suning.xyz.ci" data-i18n="navBack">个人网站</a>
-    <button id="langToggle" type="button">English</button>
-  </nav>
+<header>
+  <a class="logo" href="#" id="logoBtn">Suning Liu<small>PHOTOGRAPHS · AOTEAROA</small></a>
+  <div class="controls">
+    <nav class="modes" aria-label="Layout">
+      <button class="mode-btn sheet active" data-mode="sheet"><span class="dots"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>Sheet</button>
+      <button class="mode-btn strip" data-mode="strip"><span class="dots"><i></i><i></i><i></i><i></i><i></i></span>Strip</button>
+      <button class="mode-btn solo" data-mode="solo"><span class="dots"><i></i></span>Solo</button>
+    </nav>
+    <nav class="sorts" aria-label="Sort">
+      <button data-sort="no" class="active">Nº</button>
+      <button data-sort="place">Place</button>
+      <button data-sort="light">Light</button>
+    </nav>
+  </div>
+  <div class="head-right">
+    <button id="darkToggle" aria-label="Toggle dark page" title="Dark page"></button>
+    <button id="aboutBtn">About</button>
+    <a href="mailto:liusuning2640@gmail.com">Email</a>
+  </div>
 </header>
 
-<!-- ============ HERO ============ -->
-<section id="top" class="hero">
-  <div class="hero-stars" aria-hidden="true"></div>
-  <div class="hero-inner">
-    <p class="hero-eyebrow" data-i18n="heroEyebrow">A TRAVEL JOURNAL · 旅行日记 · 2026</p>
-    <h1><span class="h-zh">澳新十八天</span><span class="h-en">Eighteen Days,<br>Two Islands</span></h1>
-    <p class="hero-route">Sydney → Melbourne → Queenstown → Milford Sound → Wanaka → Dunedin → Lake Tekapo → Aoraki / Mt Cook → Christchurch → Hamilton → Hobbiton → Rotorua → Lake Taupo → Auckland</p>
-    <div class="hero-meta">
-      <span>2026-07-29 — 2026-08-15</span><i>·</i>
-      <span data-i18n="heroMetaDays">18 天 · 4 人朋友团</span><i>·</i>
-      <span>Suning Liu</span>
+<main id="sheetView" aria-label="Contact sheet of photographs"><div id="canvas"></div></main>
+
+<main id="stripView" aria-label="Strip of photographs"><div id="stripInner"></div></main>
+
+<main id="soloView" aria-label="Single photograph">
+  <div id="soloProgress"></div>
+  <div id="soloImgWrap"><img id="soloImg" alt=""></div>
+  <aside id="soloMeta">
+    <div class="no" id="soloNo"></div>
+    <h1 id="soloTitle"></h1>
+    <div class="place" id="soloPlace"></div>
+    <div class="params" id="soloParams"></div>
+  </aside>
+  <nav class="solo-nav">
+    <button id="prevBtn">← Prev</button>
+    <button id="backBtn">Sheet</button>
+    <button id="nextBtn">Next →</button>
+  </nav>
+</main>
+
+<section id="aboutView" aria-label="About">
+  <div class="about-grid">
+    <div class="about-thumbs" id="aboutThumbs"></div>
+    <div class="about-text">
+      <p>Suning Liu is an <span class="u">educator<svg viewBox="0 0 100 7" preserveAspectRatio="none"><path d="M1 5 Q 30 1 55 4 T 99 3"/></svg></span> and researcher based in <span class="u">Auckland<svg viewBox="0 0 100 7" preserveAspectRatio="none"><path d="M1 4 Q 35 6 60 3 T 99 4"/></svg></span>, Aotearoa New Zealand. He photographs mountains, coasts and harbour light — <span class="u">Taranaki<svg viewBox="0 0 100 7" preserveAspectRatio="none"><path d="M1 5 Q 25 2 50 5 T 99 2"/></svg></span> first, then wherever the road goes quiet.</p>
+      <p>These frames were made on the road between Christchurch, Wellington and the mountain, in the spring of 2026. No staging, no hurry — just stopping the car when the light did something.</p>
+      <p class="zh">刘苏宁，奥克兰的苏里。教育工作者，也拍山、海岸和港湾的光。照片摄于 2026 年春天基督城、惠灵顿与塔拉纳基之间——光停下来的时候，他也停下来。</p>
+    </div>
+    <div class="about-side">
+      <img id="aboutPortrait" alt="Walking toward the snow cone of Taranaki">
+      <nav class="about-links">
+        <small>Elsewhere</small>
+        <a href="https://suning.xyz.ci" target="_blank" rel="noopener">Personal site</a>
+        <a href="https://www.linkedin.com/in/snliu323" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://x.com/aizazadi01" target="_blank" rel="noopener">X</a>
+        <a href="mailto:liusuning2640@gmail.com">Email</a>
+      </nav>
     </div>
   </div>
-  <a class="scroll-cue" href="#contents" aria-label="Scroll to contents"><span data-i18n="scrollCue">向下翻阅</span><b>↓</b></a>
 </section>
 
-<!-- ============ CONTENTS ============ -->
-<section id="contents" class="contents">
-  <div class="wrap">
-    <p class="sec-kicker" data-i18n="contentsKicker">CONTENTS · 目录</p>
-    <h2 class="sec-title" data-i18n="contentsTitle">十八章，一条线</h2>
-    <ol id="contentsList" class="contents-list"></ol>
-  </div>
-</section>
+<div class="hint" id="hint">Drag to wander · Scroll to pan</div>
+<div class="count" id="count"></div>
+<div id="cursorTag"></div>
 
-<!-- ============ JOURNAL ============ -->
-<main id="journal"></main>
+<script src="thumbs.js"></script>
+<script>
+const PHOTOS = [{"n": 1, "title": "A Perfect Reflection", "slug": "a-perfect-reflection", "place": "Taranaki", "year": "2026", "w": 3840, "h": 2160, "light": 96, "params": "6mm · f/2 · 1/5000s · ISO 80", "desc": "Cone and cloud mirrored in calm tarn water"}, {"n": 2, "title": "Arcade Light", "slug": "arcade-light", "place": "Wellington", "year": "2026", "w": 3840, "h": 2160, "light": 55, "params": "6mm · f/2 · 1/30s · ISO 130", "desc": "Ornate shopping arcade interior with escalator and cafe sign"}, {"n": 3, "title": "Boardwalk Through Trees", "slug": "boardwalk-through-trees", "place": "Taranaki", "year": "2026", "w": 2160, "h": 3840, "light": 40, "params": "6mm · f/2 · 1/90s · ISO 150", "desc": "Vertical boardwalk vanishing into tall forest"}, {"n": 4, "title": "Cloud Catching Fire", "slug": "cloud-catching-fire", "place": "New Zealand", "year": "2026", "w": 3840, "h": 2160, "light": 88, "params": "6mm · f/2 · 1/250s · ISO 60", "desc": "Sunlit cumulus cloud over a quiet rural road at dusk"}, {"n": 5, "title": "City to the Water", "slug": "city-to-the-water", "place": "Wellington", "year": "2026", "w": 3840, "h": 2160, "light": 62, "params": "6mm · f/2 · 1/2500s · ISO 50", "desc": "Dense city blocks running down to the harbour"}, {"n": 6, "title": "Hill, Grass, Distant Sea", "slug": "hill-grass-distant-sea", "place": "Taranaki", "year": "2026", "w": 3840, "h": 2160, "light": 94, "params": "6mm · f/2 · 1/3000s · ISO 80", "desc": "Rounded scrub hill with the sea on the horizon"}, {"n": 7, "title": "Lighthouse over Green", "slug": "lighthouse-over-green", "place": "Taranaki coast", "year": "2026", "w": 3840, "h": 2160, "light": 90, "params": "6mm · f/2 · 1/2500s · ISO 50", "desc": "Lighthouse above a wide green field under streaked cloud"}, {"n": 8, "title": "Cannon above the City", "slug": "cannon-above-the-city", "place": "Wellington", "year": "2026", "w": 3840, "h": 2160, "light": 58, "params": "6mm · f/2 · 1/2500s · ISO 110", "desc": "Historic cannon on a grassy lookout path"}, {"n": 9, "title": "The Tarn Holds Still", "slug": "the-tarn-holds-still", "place": "Taranaki", "year": "2026", "w": 3840, "h": 2160, "light": 97, "params": "6mm · f/2 · 1/5000s · ISO 80", "desc": "Snow cone over a still tarn, boardwalk curving through tussock"}, {"n": 10, "title": "Grey Light over Wellington", "slug": "grey-light-over-wellington", "place": "Wellington", "year": "2026", "w": 3840, "h": 2160, "light": 45, "params": "6mm · f/2 · 1/2500s · ISO 50", "desc": "City and harbour under layered grey cloud"}, {"n": 11, "title": "Forest Light, Tangled", "slug": "forest-light-tangled", "place": "Taranaki", "year": "2026", "w": 3840, "h": 2160, "light": 38, "params": "6mm · f/2 · 1/60s · ISO 130", "desc": "Dense mossy forest interior with fallen branches"}, {"n": 12, "title": "Cone from the Slope", "slug": "cone-from-the-slope", "place": "Taranaki", "year": "2026", "w": 3840, "h": 2160, "light": 93, "params": "6mm · f/2 · 1/4000s · ISO 80", "desc": "Snow cone seen across a golden tussock slope"}, {"n": 13, "title": "Corner Building, Yellow Bus", "slug": "corner-building-yellow-bus", "place": "Wellington", "year": "2026", "w": 3840, "h": 2160, "light": 60, "params": "6mm · f/2 · 1/3200s · ISO 130", "desc": "Historic corner building with a yellow bus at the lights"}, {"n": 14, "title": "Pools in the Tussock", "slug": "pools-in-the-tussock", "place": "Taranaki", "year": "2026", "w": 3840, "h": 2160, "light": 92, "params": "6mm · f/2 · 1/4000s · ISO 50", "desc": "Scattered melt pools across open tussock under broken cloud"}, {"n": 15, "title": "Looking over the Harbour", "slug": "looking-over-the-harbour", "place": "Wellington", "year": "2026", "w": 3840, "h": 2160, "light": 50, "params": "6mm · f/2 · 1/1500s · ISO 50", "desc": "Figure from behind above a grey harbour city"}, {"n": 16, "title": "The Whole Tarn", "slug": "the-whole-tarn", "place": "Taranaki", "year": "2026", "w": 3840, "h": 2160, "light": 95, "params": "6mm · f/2 · 1/4000s · ISO 80", "desc": "Panoramic tarn and boardwalk beneath the cone"}, {"n": 17, "title": "Street Corner, Old Stone", "slug": "street-corner-old-stone", "place": "Wellington", "year": "2026", "w": 3840, "h": 2160, "light": 57, "params": "6mm · f/2 · 1/1250s · ISO 80", "desc": "Heritage stone building from across the intersection"}, {"n": 18, "title": "Lighthouse, Bare Branches", "slug": "lighthouse-bare-branches", "place": "Taranaki coast", "year": "2026", "w": 3840, "h": 2160, "light": 89, "params": "6mm · f/2 · 1/2500s · ISO 50", "desc": "White lighthouse on a grassy rise, bare tree in foreground"}, {"n": 19, "title": "Figure at the Tarn Edge", "slug": "figure-at-the-tarn-edge", "place": "Taranaki", "year": "2026", "w": 3840, "h": 2160, "light": 96, "params": "6mm · f/2 · 1/2500s · ISO 50", "desc": "Boardwalk foreground, lone figure at left, cone across the water"}, {"n": 20, "title": "Port in Turquoise", "slug": "port-in-turquoise", "place": "Wellington", "year": "2026", "w": 3840, "h": 2160, "light": 66, "params": "6mm · f/2 · 1/2500s · ISO 50", "desc": "Harbour and wharves framed by dark trees"}, {"n": 21, "title": "Reflection, Right Side", "slug": "reflection-right-side", "place": "Taranaki", "year": "2026", "w": 3840, "h": 2160, "light": 97, "params": "6mm · f/2 · 1/5000s · ISO 70", "desc": "Wide tarn reflection with tiny figures on the far boardwalk"}, {"n": 22, "title": "Harbour under Grey", "slug": "harbour-under-grey", "place": "Wellington", "year": "2026", "w": 3840, "h": 2160, "light": 42, "params": "6mm · f/2 · 1/1500s · ISO 50", "desc": "City and harbour from a green lookout under heavy cloud"}, {"n": 23, "title": "Walking Toward the Cone", "slug": "walking-toward-the-cone", "place": "Taranaki", "year": "2026", "w": 3840, "h": 2160, "light": 95, "params": "6mm · f/2 · 1/4000s · ISO 100", "desc": "Hiker with backpack seen from behind facing the mountain"}, {"n": 24, "title": "Boardwalk to the Mountain", "slug": "boardwalk-to-the-mountain", "place": "Taranaki", "year": "2026", "w": 3840, "h": 2160, "light": 94, "params": "6mm · f/2 · 1/4000s · ISO 80", "desc": "Timber boardwalk leading toward tarn and cone"}];
+const $ = s => document.querySelector(s);
+const pad = n => String(n).padStart(2,'0');
+let mode = 'sheet', sortKey = 'no', soloIdx = 0, aboutOpen = false;
 
-<!-- ============ COLOPHON ============ -->
-<footer class="colophon">
-  <div class="wrap">
-    <p class="colo-mark">✳</p>
-    <p class="colo-title" data-i18n="coloTitle">澳新十八天</p>
-    <p class="colo-text" data-i18n="coloText">照片由作者拍摄，陆续上传中。行程、价格与贴士以出发前整理为准，仅供参考。</p>
-    <p class="colo-text-en">Photographs by Suning Liu — being uploaded. Itinerary, prices and tips as planned before departure.</p>
-    <p class="colo-links"><a href="https://suning.xyz.ci" data-i18n="coloBack">← 回到个人网站</a><a href="#top" data-i18n="coloTop">回到开头 ↑</a></p>
-  </div>
-</footer>
+function sorted(){
+  const arr = [...PHOTOS];
+  if(sortKey==='place') arr.sort((a,b)=> a.place.localeCompare(b.place) || a.n-b.n);
+  if(sortKey==='light') arr.sort((a,b)=> b.light-a.light || a.n-b.n);
+  return arr;
+}
+$('#count').textContent = PHOTOS.length + ' photographs · 2026';
 
-<script src="app.js"></script>
+/* ---------- sheet: infinite pannable contact sheet ---------- */
+const sheetView = $('#sheetView'), canvas = $('#canvas');
+let tileW=0, tileH=0, off={x:0,y:0}, target={x:0,y:0}, vel={x:0,y:0};
+let dragging=false, dragMoved=0, lastPt=null;
+
+function layoutSheet(){
+  const arr = sorted();
+  const vw = innerWidth;
+  const cols = vw < 640 ? 3 : vw < 1100 ? 4 : 6;
+  const colW = vw < 640 ? vw*0.42 : Math.min(248, vw*0.135);
+  const gapX = vw < 640 ? 34 : 74, gapY = vw < 640 ? 40 : 66;
+  tileW = cols*(colW+gapX);
+  const colY = Array.from({length:cols},(_,c)=> (c%3)*86 + (c%2)*34);
+  const placed = arr.map((p,i)=>{
+    const c = i % cols;
+    const w = colW * (p.h>p.w ? 0.82 : 1);
+    const h = w * p.h/p.w;
+    const x = c*(colW+gapX) + (colW-w)/2, y = colY[c];
+    colY[c] += h + 30 + gapY;
+    return {p,x,y,w};
+  });
+  tileH = Math.max(...colY) + gapY;
+  canvas.innerHTML='';
+  for(let dx=-1;dx<=1;dx++) for(let dy=-1;dy<=1;dy++){
+    const tile=document.createElement('div'); tile.className='tile';
+    tile.style.transform=`translate(${dx*tileW}px,${dy*tileH}px)`;
+    for(const {p,x,y,w} of placed){
+      const el=document.createElement('figure'); el.className='ph';
+      el.style.cssText=`left:${x}px;top:${y}px;width:${w}px`;
+      el.innerHTML=`<img src="${THUMBS[p.slug]}" alt="${p.title}" draggable="false">
+        <figcaption class="cap"><b>${pad(p.n)}</b><span>${p.title}</span></figcaption>`;
+      el.addEventListener('click',()=>{ if(dragMoved<6) openSolo(PHOTOS.indexOf(p)); });
+      tile.appendChild(el);
+    }
+    canvas.appendChild(tile);
+  }
+}
+function wrap(v,t){ return ((v % t) + t) % t; }
+function tick(){
+  if(!dragging){
+    target.x += vel.x; target.y += vel.y;
+    vel.x *= .94; vel.y *= .94;
+  }
+  off.x += (target.x-off.x)*.12;
+  off.y += (target.y-off.y)*.12;
+  if(tileW) canvas.style.transform =
+    `translate(${wrap(off.x,tileW)-tileW}px,${wrap(off.y,tileH)-tileH}px)`;
+  requestAnimationFrame(tick);
+}
+sheetView.addEventListener('pointerdown',e=>{
+  dragging=true; dragMoved=0; lastPt={x:e.clientX,y:e.clientY}; vel={x:0,y:0};
+  sheetView.classList.add('dragging'); sheetView.setPointerCapture(e.pointerId);
+});
+sheetView.addEventListener('pointermove',e=>{
+  if(!dragging) return;
+  const dx=e.clientX-lastPt.x, dy=e.clientY-lastPt.y;
+  dragMoved += Math.abs(dx)+Math.abs(dy);
+  target.x+=dx; target.y+=dy; vel={x:dx,y:dy};
+  lastPt={x:e.clientX,y:e.clientY};
+});
+addEventListener('pointerup',()=>{ dragging=false; sheetView.classList.remove('dragging'); });
+sheetView.addEventListener('wheel',e=>{
+  e.preventDefault();
+  target.x -= e.deltaX; target.y -= e.deltaY;
+},{passive:false});
+
+/* ---------- strip ---------- */
+function layoutStrip(){
+  const inner=$('#stripInner'); inner.innerHTML='';
+  for(const p of sorted()){
+    const el=document.createElement('figure'); el.className='strip-item';
+    el.innerHTML=`<img src="${THUMBS[p.slug]}" alt="${p.title}" draggable="false">
+      <figcaption class="cap"><b>${pad(p.n)}</b><span>${p.title}</span></figcaption>`;
+    el.addEventListener('click',()=>openSolo(PHOTOS.indexOf(p)));
+    inner.appendChild(el);
+  }
+}
+$('#stripView').addEventListener('wheel',e=>{
+  if(Math.abs(e.deltaY)>Math.abs(e.deltaX)){ e.preventDefault(); e.currentTarget.scrollLeft+=e.deltaY; }
+},{passive:false});
+
+/* ---------- solo ---------- */
+const soloView=$('#soloView'), soloImg=$('#soloImg'), cursorTag=$('#cursorTag');
+const loadedChunks=new Set();
+function loadLarge(p){
+  const show=()=>{ if(PHOTOS[soloIdx]===p && window.LARGE && LARGE[p.slug]) soloImg.src=LARGE[p.slug]; };
+  if(window.LARGE && LARGE[p.slug]) return show();
+  const c=Math.floor(PHOTOS.indexOf(p)/6);
+  if(loadedChunks.has(c)) return;
+  loadedChunks.add(c);
+  const s=document.createElement('script'); s.src='large-'+c+'.js'; s.onload=show;
+  document.head.appendChild(s);
+}
+function openSolo(i){
+  soloIdx=(i+PHOTOS.length)%PHOTOS.length;
+  const p=PHOTOS[soloIdx];
+  soloImg.alt=p.title;
+  soloImg.src=THUMBS[p.slug];
+  loadLarge(p);
+  $('#soloNo').textContent='Nº '+pad(p.n);
+  $('#soloTitle').textContent=p.title;
+  $('#soloPlace').textContent=`${p.place}, New Zealand · ${p.year}`;
+  $('#soloParams').textContent=p.params;
+  $('#soloProgress').textContent=`${pad(p.n)} / ${pad(PHOTOS.length)}`;
+  const wrapEl=$('#soloImgWrap'); wrapEl.classList.remove('fade'); void wrapEl.offsetWidth; wrapEl.classList.add('fade');
+  history.replaceState(null,'','#/p/'+p.slug);
+  setMode('solo');
+}
+soloImg.addEventListener('click',()=>openSolo(soloIdx+1));
+soloImg.addEventListener('mousemove',e=>{
+  const next=PHOTOS[(soloIdx+1)%PHOTOS.length];
+  cursorTag.textContent=pad(next.n)+' →';
+  cursorTag.style.display='block';
+  cursorTag.style.left=e.clientX+'px'; cursorTag.style.top=e.clientY+'px';
+});
+soloImg.addEventListener('mouseleave',()=>cursorTag.style.display='none');
+$('#nextBtn').onclick=()=>openSolo(soloIdx+1);
+$('#prevBtn').onclick=()=>openSolo(soloIdx-1);
+$('#backBtn').onclick=()=>setMode('sheet');
+let wheelLock=0;
+soloView.addEventListener('wheel',e=>{
+  const now=Date.now(); if(now-wheelLock<650) return;
+  if(Math.abs(e.deltaY)<24) return;
+  wheelLock=now; openSolo(soloIdx+(e.deltaY>0?1:-1));
+},{passive:true});
+addEventListener('keydown',e=>{
+  if(aboutOpen && e.key==='Escape') return toggleAbout(false);
+  if(mode!=='solo') return;
+  if(e.key==='ArrowRight'||e.key===' ') openSolo(soloIdx+1);
+  if(e.key==='ArrowLeft') openSolo(soloIdx-1);
+  if(e.key==='Escape') setMode('sheet');
+});
+
+/* ---------- modes / sort / about ---------- */
+function setMode(m){
+  mode=m;
+  sheetView.style.display = m==='sheet' ? 'block':'none';
+  $('#stripView').style.display = m==='strip' ? 'block':'none';
+  soloView.style.display = m==='solo' ? 'block':'none';
+  document.querySelectorAll('.mode-btn').forEach(b=>b.classList.toggle('active',b.dataset.mode===m));
+  $('#hint').textContent = m==='sheet' ? 'Drag to wander · Scroll to pan'
+    : m==='strip' ? 'Scroll sideways' : 'Scroll or click for next';
+  if(m!=='solo') history.replaceState(null,'','#');
+  if(m==='strip') layoutStrip();
+}
+document.querySelectorAll('.mode-btn').forEach(b=>b.onclick=()=>{
+  if(b.dataset.mode==='solo') openSolo(soloIdx); else setMode(b.dataset.mode);
+});
+document.querySelectorAll('.sorts button').forEach(b=>b.onclick=()=>{
+  sortKey=b.dataset.sort;
+  document.querySelectorAll('.sorts button').forEach(x=>x.classList.toggle('active',x===b));
+  layoutSheet(); if(mode==='strip') layoutStrip();
+});
+function toggleAbout(open){
+  aboutOpen=open;
+  $('#aboutView').style.display=open?'block':'none';
+  $('#aboutBtn').textContent=open?'Back':'About';
+}
+$('#aboutBtn').onclick=()=>toggleAbout(!aboutOpen);
+$('#logoBtn').onclick=e=>{ e.preventDefault(); toggleAbout(false); setMode('sheet'); };
+$('#darkToggle').onclick=()=>document.body.classList.toggle('dark');
+
+const thumbs=$('#aboutThumbs');
+[PHOTOS[0],PHOTOS[3],PHOTOS[6],PHOTOS[10],PHOTOS[16]].forEach(p=>{
+  const img=document.createElement('img');
+  img.src=THUMBS[p.slug]; img.alt=p.title;
+  img.onclick=()=>{ toggleAbout(false); openSolo(PHOTOS.indexOf(p)); };
+  thumbs.appendChild(img);
+});
+
+/* ---------- init ---------- */
+$('#aboutPortrait').src=THUMBS['walking-toward-the-cone'];
+layoutSheet(); tick();
+addEventListener('resize',layoutSheet);
+const m=location.hash.match(/^#\/p\/(.+)$/);
+if(m){ const i=PHOTOS.findIndex(p=>p.slug===m[1]); if(i>=0) openSolo(i); }
+</script>
 </body>
 </html>
