@@ -31,7 +31,11 @@ a{color:inherit;text-decoration:none}
 /* ---------- header ---------- */
 header{
   position:fixed;inset:0 0 auto 0;z-index:40;
-  background:linear-gradient(to bottom, color-mix(in srgb, var(--bg) 88%, transparent), transparent);
+  background:linear-gradient(to bottom, var(--bg) 55%, transparent);
+  backdrop-filter:blur(7px); -webkit-backdrop-filter:blur(7px);
+  -webkit-mask-image:linear-gradient(to bottom, black 62%, transparent);
+  mask-image:linear-gradient(to bottom, black 62%, transparent);
+  padding-bottom:34px;
   display:flex;align-items:flex-start;justify-content:space-between;
   padding:20px 26px;pointer-events:none;
 }
@@ -379,6 +383,8 @@ function setMode(m){
   $('#hint').textContent = m==='sheet' ? 'Drag to wander · Scroll to pan'
     : m==='strip' ? 'Scroll sideways' : 'Scroll or click for next';
   if(m!=='solo') history.replaceState(null,'','#');
+  $('#hint').style.display = m==='solo' ? 'none':'block';
+  $('#count').style.display = m==='solo' ? 'none':'block';
   if(m==='strip') layoutStrip();
 }
 document.querySelectorAll('.mode-btn').forEach(b=>b.onclick=()=>{
