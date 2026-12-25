@@ -31,6 +31,7 @@ a{color:inherit;text-decoration:none}
 /* ---------- header ---------- */
 header{
   position:fixed;inset:0 0 auto 0;z-index:40;
+  background:linear-gradient(to bottom, color-mix(in srgb, var(--bg) 88%, transparent), transparent);
   display:flex;align-items:flex-start;justify-content:space-between;
   padding:20px 26px;pointer-events:none;
 }
@@ -55,16 +56,16 @@ header>*{pointer-events:auto}
 .head-right button:hover,.head-right a:hover{color:var(--ink)}
 #darkToggle{width:15px;height:15px;border-radius:50%;border:1.5px solid var(--grey);background:linear-gradient(90deg,var(--ink) 50%,transparent 50%)}
 .hint{
-  position:fixed;left:26px;bottom:20px;z-index:30;font-size:10px;letter-spacing:.18em;
+  position:fixed;left:26px;bottom:20px;z-index:30;text-shadow:0 0 8px var(--bg),0 0 3px var(--bg);font-size:10px;letter-spacing:.18em;
   color:var(--faint);text-transform:uppercase;pointer-events:none;
 }
 .count{
-  position:fixed;right:26px;bottom:20px;z-index:30;font-size:10px;letter-spacing:.18em;
+  position:fixed;right:26px;bottom:20px;z-index:30;text-shadow:0 0 8px var(--bg),0 0 3px var(--bg);font-size:10px;letter-spacing:.18em;
   color:var(--faint);text-transform:uppercase;pointer-events:none;text-align:right;
 }
 
 /* ---------- sheet ---------- */
-#sheetView{position:fixed;inset:0;cursor:grab;touch-action:none}
+#sheetView{position:fixed;inset:0;z-index:0;cursor:grab;touch-action:none}
 #sheetView.dragging{cursor:grabbing}
 #canvas{position:absolute;left:0;top:0;will-change:transform}
 .tile{position:absolute;left:0;top:0}
@@ -76,16 +77,16 @@ header>*{pointer-events:auto}
 .ph:hover .cap b{background:var(--hi);color:#14161a}
 
 /* ---------- strip ---------- */
-#stripView{position:fixed;inset:0;display:none;overflow-x:auto;overflow-y:hidden;scrollbar-width:none}
+#stripView{position:fixed;inset:0;z-index:0;display:none;overflow-x:auto;overflow-y:hidden;scrollbar-width:none}
 #stripView::-webkit-scrollbar{display:none}
 #stripInner{display:flex;align-items:flex-end;gap:64px;height:100%;padding:0 12vw;width:max-content}
-.strip-item{flex:none;cursor:pointer;padding-bottom:16vh}
+.strip-item{flex:none;cursor:pointer;padding-bottom:27vh}
 .strip-item img{display:block;height:36vh;width:auto;user-select:none;-webkit-user-drag:none}
 .strip-item:hover .cap b{background:var(--hi);color:#14161a}
 
 /* ---------- solo ---------- */
 #soloView{position:fixed;inset:0;display:none;z-index:20}
-#soloImgWrap{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;padding:84px 340px 56px 110px}
+#soloImgWrap{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;padding:84px 340px 92px 110px}
 #soloImg{max-width:100%;max-height:100%;display:block;cursor:pointer;box-shadow:none}
 #soloMeta{position:absolute;right:64px;top:50%;transform:translateY(-50%);width:230px}
 #soloMeta .no{font-size:11px;letter-spacing:.2em;color:var(--grey)}
@@ -96,7 +97,7 @@ header>*{pointer-events:auto}
   position:absolute;left:30px;top:50%;transform:translateY(-50%) rotate(180deg);
   writing-mode:vertical-rl;font-size:11px;letter-spacing:.3em;color:var(--grey);
 }
-.solo-nav{position:absolute;bottom:52px;display:flex;gap:26px;font-size:12px;color:var(--grey);left:110px}
+.solo-nav{position:absolute;bottom:30px;z-index:5;display:flex;gap:26px;font-size:12px;color:var(--grey);left:110px}
 .solo-nav button{color:var(--grey)} .solo-nav button:hover{color:var(--ink)}
 #cursorTag{
   position:fixed;z-index:60;pointer-events:none;font-size:11px;font-weight:600;
@@ -253,7 +254,7 @@ function layoutSheet(){
     const tile=document.createElement('div'); tile.className='tile';
     tile.style.transform=`translate(${dx*tileW}px,${dy*tileH}px)`;
     for(const {p,x,y,w} of placed){
-      const el=document.createElement('figure'); el.className='ph';
+      const el=document.createElement('figure'); el.className='ph'; el.dataset.slug=p.slug;
       el.style.cssText=`left:${x}px;top:${y}px;width:${w}px`;
       el.innerHTML=`<img src="${THUMBS[p.slug]}" alt="${p.title}" draggable="false">
         <figcaption class="cap"><b>${pad(p.n)}</b><span>${p.title}</span></figcaption>`;
@@ -286,7 +287,16 @@ sheetView.addEventListener('pointermove',e=>{
   target.x+=dx; target.y+=dy; vel={x:dx,y:dy};
   lastPt={x:e.clientX,y:e.clientY};
 });
-addEventListener('pointerup',()=>{ dragging=false; sheetView.classList.remove('dragging'); });
+addEventListener('pointerup',e=>{
+  const wasDragging=dragging; dragging=false; sheetView.classList.remove('dragging');
+  if(wasDragging && mode==='sheet' && dragMoved<6){
+    const el=document.elementFromPoint(e.clientX,e.clientY)?.closest('.ph');
+    if(el && el.dataset.slug){
+      const i=PHOTOS.findIndex(p=>p.slug===el.dataset.slug);
+      if(i>=0) openSolo(i);
+    }
+  }
+});
 sheetView.addEventListener('wheel',e=>{
   e.preventDefault();
   target.x -= e.deltaX; target.y -= e.deltaY;
